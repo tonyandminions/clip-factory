@@ -1,5 +1,7 @@
 # clip-factory — Tony & Minions
 
+> **CHANGED 11-29 (Justin: "let's do it"): the channel is now STREAMER MOMENTS, not GTA 6 only.** Read the section "GO WIDER" before anything else. For Speed, Kai Cenat, LACY, Burnt Peanut and JasonTheWeen any category counts, and it overrides every "GTA 6 only" / "stop if it isn't GTA 6" line in this file and in your task prompt. `live_on_gta6` in fresh/latest.json now lists wide streamers live on ANY game.
+
 > **⛔ INSTAGRAM IS GONE (11-19, 9:51 PM ET).** Meta permanently disabled @tonyandminions after review ("doesn't follow our Community Standards"). Until Justin says otherwise: no crew member posts, schedules, stories, submits, replies or logs in to Instagram. Scheduler: drop "instagram" from every scheduled Metricool post (updateScheduledPost, full payload; never delete) and from IG stories (Story Crew: Facebook stories only). Submitter/Live Hunter: never submit Instagram. Analyst: drop Instagram from the numbers. **Do NOT create a new Instagram account** — that counts as evading enforcement under Meta's rules and can take the Facebook Page down with it. Facebook is the same company, so treat it gently until Justin decides (see STATUS).
 
 
@@ -241,6 +243,8 @@ Justin 11-27: "we might have to switch our strategy and start posting the next t
 - Until then GTA 6 stays the main topic (launched 11-18/19 with record viewership; Kai Cenat's GTA 6 clips were still our top scan results on 11-27). A non-GTA clip from Speed, Kai Cenat or Burnt Peanut is allowed as a growth post any time it passes the quality gate (rule 2) - the channel is about streamer moments.
 
 ## ClipSpeed live route (official connector, from 11-24) — the automated way to get fresh footage
+**11-29 GO WIDER applies here: a wide streamer (Speed, Kai Cenat, LACY, Burnt Peanut, JasonTheWeen) is clipped on ANY category; do not stop a session because the stream isn't GTA 6. See the section "GO WIDER".**
+
 **WHO GETS CREDITS, updated 11-25 (Justin: "let's not forget about Kai Cenat too if he posts, and Burnt Peanut gets views"; growth comes before paid campaigns). This replaces step 2 "who to clip" in the Live Clipper's prompt and the "paid streamers only" line in step 3 below; the credit gate, 10-minute limit and 1 session per 2 days stay.**
 Pick the first one who is live on GTA 6 right now, in this order: **1. Speed** (YouTube) · **2. Kai Cenat** (twitch.tv/kaicenat) · **3. LACY** · **4. Burnt Peanut** (twitch.tv/theburntpeanut) · 5. Clix · 6. YourRAGE · 7. JasonTheWeen. Don't clip the same streamer two sessions in a row if another one on the list is live. Still never: KreekCraft, MissMikkaa, realkatieb, AsianJeff (Justin 11-26: doesn't perform; campaign over 11/26). No new AsianJeff clips on any platform. Kai, Speed and Burnt Peanut clips are growth posts (credit line + link like other growth streamers, never submitted); push Justin one line when one is posted.
 
