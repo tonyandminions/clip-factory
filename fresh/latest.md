@@ -1,11 +1,11 @@
-# Fresh pick shortlist 2026-11-29_1735 ET (last 24 h, Twitch official API)
+# Fresh pick shortlist 2026-11-29_1828 ET (last 24 h, Twitch official API)
 
-Live on GTA 6 now: missmikkaa
-Roster live now (any game): lacy - Just Chatting (13587), jasontheween - Just Chatting (12528), realkatieb - QSMP (11058), missmikkaa - Grand Theft Auto VI (4972), bobby_vanriper - Fortnite (47)
-What the roster's clips are about (last 24 h): Just Chatting 37% (142), Grand Theft Auto VI 32% (122), Fortnite 13% (51), Halo Infinite 8% (30), ROBLOX 6% (25), QSMP 2% (7), VALORANT 1% (4), IRL 1% (2)
+Live and worth clipping now (GTA 6, or a wide streamer on anything): lacy [VALORANT, 14100], jasontheween [VALORANT, 11744]
+Roster live now (any game): lacy - VALORANT (14100), jasontheween - VALORANT (11744), realkatieb - QSMP (10136), bobby_vanriper - Just Chatting (46)
+What the roster's clips are about (last 24 h): Just Chatting 34% (131), Grand Theft Auto VI 33% (129), Fortnite 14% (53), Halo Infinite 8% (30), ROBLOX 6% (22), QSMP 4% (15), VALORANT 1% (5), IRL 1% (2), Minecraft 0% (1), ARC Raiders 0% (1), no category 0% (1)
 
-1. **KaiCenat** (growth) score 13.99: "He Really Thought It Was a Tunnel 💀" - 16 views in 12.6 h by 2 clipper(s), 13 s, mechanic - https://www.twitch.tv/kaicenat/clip/BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb
-2. **KaiCenat** (growth) score 13.09: "😂😂" - 3 views in 0.5 h by 1 clipper(s), 30 s, other - https://www.twitch.tv/kaicenat/clip/CheerfulLachrymoseCormorantHeyGuys-F31ls6l5zzvt0RJI
-3. **MissMikkaa** (growth) score 12.3: "The reason why Mikkaa doesn't do wheelies" - 34 views in 5.7 h by 2 clipper(s), 28 s, story - https://www.twitch.tv/missmikkaa/clip/GoldenVastFiddleheadsRedCoat-BUMlxP4i60zjgHIr
-4. **KaiCenat** (growth) score 12.23: "kai" - 1 views in 1.7 h by 1 clipper(s), 60 s, mechanic - https://www.twitch.tv/kaicenat/clip/ShinyAssiduousShrew4Head-SBdKMY0F352NTnI2
-5. **KaiCenat** (growth) score 12.0: "Kai AND CHAT RAGE BAIT SPEED" - 1 views in 1.8 h by 1 clipper(s), 30 s, mechanic - https://www.twitch.tv/kaicenat/clip/RamshackleCrispyBulgogiDuDudu-1qc7HConHCV1aZCu
+1. **Lacy** (LACY) score 20.79: "???" - 28 views in 1.7 h by 1 clipper(s), 30 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/MuddySpunkyMonitorBlargNaut-wCNvN1QBHDMW1xa6
+2. **jasontheween** (JasonTheWeen) score 19.52: "MOODA" - 42 views in 1.3 h by 1 clipper(s), 29 s, other, Just Chatting - https://www.twitch.tv/jasontheween/clip/StrongEmpathicMeatloafResidentSleeper-mUK83MC24FLZXzAx
+3. **Lacy** (LACY) score 18.33: "sold" - 8 views in 0.8 h by 1 clipper(s), 30 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/LightHomelyCurryBrokeBack-4bYrbFU1senHm-Xy
+4. **Lacy** (LACY) score 18.18: "a" - 509 views in 21.3 h by 3 clipper(s), 37 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/VainCrispyJamWOOP-w6DWRTgIWoRE9JIk
+5. **Lacy** (LACY) score 16.87: "ii" - 8 views in 1.1 h by 1 clipper(s), 58 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/SleepyRenownedWerewolfUnSane-htpBc2Xnv-AGue37
