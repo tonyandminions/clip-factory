@@ -1279,7 +1279,8 @@
    "status": "scheduled",
    "date": "2026-11-23 20:10",
    "caption": "held L2 to land a seaplane smooth as butter",
-   "platforms": "TT"
+   "platforms": "TT",
+   "x": "2026-11-30 12:10 (by hand)"
   },
   {
    "name": "AJ_NotScared",

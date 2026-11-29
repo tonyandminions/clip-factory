@@ -443,7 +443,12 @@
    "metricool_uuid": "-6095861867550521973",
    "tiktok_media": "https://raw.githubusercontent.com/tonyandminions/clip-factory/out/run-97/AJ_Plane_TT/AJ_Plane_TT_HQ.mp4",
    "tiktok_explain": true,
-   "tiktok_note": "Metricool TikTok post switched to the explainer version 11-21 11:34 PM"
+   "tiktok_note": "Metricool TikTok post switched to the explainer version 11-21 11:34 PM",
+   "x_slot": "2026-11-30 12:10 (by hand)",
+   "point": {
+    "type": "tip",
+    "line": "In GTA 6 you hold L2 to slow a seaplane down and land it smoothly."
+   }
   },
   {
    "name": "CLIX_HouseRobbery",
