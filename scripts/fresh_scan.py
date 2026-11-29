@@ -145,7 +145,7 @@ def score_group(g, cfg, live, now):
         "clippers": len(g), "age_h": round(age_h, 1), "views_per_h": round(velocity), "duration": dur,
         "url": best["url"], "clip": best["id"], "vod": best.get("video_id") or None,
         "vod_offset": best.get("vod_offset"), "created_at": best["created_at"],
-        "thumbnail": best.get("thumbnail_url"), "live_now": login in live, "points": pts, "fresh": round(fresh, 2),
+        "thumbnail": best.get("thumbnail_url"), "live_now": login in live, "game_id": best.get("game_id"), "points": pts, "fresh": round(fresh, 2),
     }
 
 
@@ -168,7 +168,10 @@ def scan(cfg):
     logins = list(cfg["roster"])
     users = {u["id"]: u["login"] for u in h.get("users", {"login": logins})["data"]}
     streams = h.get("streams", {"user_id": list(users), "first": 100})["data"]
-    live = {s["user_login"].lower(): s for s in streams if s.get("game_id") == gid}
+    # 11-29 "go wider" (Justin): for the wide streamers any category counts, not only GTA 6
+    wide = set(cfg.get("wide_logins", []))
+    live = {s["user_login"].lower(): s for s in streams if s.get("game_id") == gid or s["user_login"].lower() in wide}
+    TREND["gid"] = gid
     # trend watch (Justin 11-27: "start posting the next trend if GTA is slowing down and streamers are on the next thing")
     TREND["live_all"] = [{"login": s["user_login"].lower(), "game": s.get("game_name") or "?",
                           "viewers": s.get("viewer_count"), "title": s.get("title", "")[:90]} for s in streams]
@@ -180,7 +183,7 @@ def scan(cfg):
                                "ended_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "first": 50})["data"]
         for c in data:
             TREND["clip_games"].setdefault(c.get("game_id") or "", []).append((login, c.get("view_count", 0)))
-            if c.get("game_id") != gid:
+            if c.get("game_id") != gid and login not in wide:
                 continue
             c["broadcaster_login"] = login
             clips.append(c)
@@ -190,13 +193,13 @@ def scan(cfg):
         names.update({g["id"]: g["name"] for g in h.get("games", {"id": ids[i:i + 90]})["data"]})
     mix = []
     for g, rows in TREND["clip_games"].items():
-        mix.append({"game": names.get(g, g or "no category"), "clips": len(rows), "clip_views": sum(v for _, v in rows),
+        mix.append({"_id": g, "game": names.get(g, g or "no category"), "clips": len(rows), "clip_views": sum(v for _, v in rows),
                     "streamers": sorted({l for l, _ in rows})})
     mix.sort(key=lambda m: -m["clips"])
     tot = sum(m["clips"] for m in mix) or 1
     for m in mix:
         m["share"] = round(m["clips"] / tot, 2)
-    TREND["game_mix"] = mix[:8]
+    TREND["game_mix"] = mix[:12]
     return clips, live, now
 
 
@@ -206,19 +209,26 @@ TREND = {"live_all": [], "clip_games": {}, "game_mix": []}
 def write(out_dir, ranked, dropped, live, now, cfg):
     os.makedirs(out_dir, exist_ok=True)
     stamp = now.astimezone(dt.timezone(dt.timedelta(hours=-5))).strftime("%Y-%m-%d_%H%M")
-    doc = {"scanned_at": now.isoformat(), "hours": cfg["hours"], "live_on_gta6": sorted(live),
+    gnames = {g: m["game"] for m in TREND["game_mix"] for g in [m.get("_id")] if g}
+    for srow in ranked:
+        srow["game"] = gnames.get(srow.get("game_id"), cfg["game_name"] if srow.get("game_id") == TREND.get("gid") else "other")
+    doc = {"scanned_at": now.isoformat(), "hours": cfg["hours"],
+           # name kept for the tasks that read it; since 11-29 it means "live and worth clipping": anyone on GTA 6 + wide streamers on anything
+           "live_on_gta6": sorted(live),
+           "live_detail": [{"login": l, "game": v.get("game_name"), "viewers": v.get("viewer_count"),
+                            "wide": l in set(cfg.get("wide_logins", []))} for l, v in sorted(live.items(), key=lambda kv: -(kv[1].get("viewer_count") or 0))],
            "roster_live_now": TREND["live_all"], "roster_game_mix": TREND["game_mix"],
            "top": ranked[:cfg["top"]], "others": ranked[cfg["top"]:cfg["top"] + 15], "already_posted": dropped[:30]}
     for n in (f"{stamp}.json", "latest.json"):
         json.dump(doc, open(os.path.join(out_dir, n), "w"), indent=1)
     lines = [f"# Fresh pick shortlist {stamp} ET (last {cfg['hours']} h, Twitch official API)", "",
-             "Live on GTA 6 now: " + (", ".join(sorted(live)) or "nobody"),
+             "Live and worth clipping now (GTA 6, or a wide streamer on anything): " + (", ".join(f"{l} [{v.get('game_name')}, {v.get('viewer_count')}]" for l, v in live.items()) or "nobody"),
              "Roster live now (any game): " + (", ".join(f"{x['login']} - {x['game']} ({x['viewers']})" for x in TREND["live_all"]) or "nobody"),
              "What the roster's clips are about (last %d h): " % cfg["hours"] + (", ".join(f"{m['game']} {int(m['share'] * 100)}% ({m['clips']})" for m in TREND["game_mix"]) or "no clips"), ""]
     for i, s in enumerate(ranked[:cfg["top"]], 1):
         lines.append(f"{i}. **{s['name']}** ({s['campaign']}{', ENDED' if s['campaign_expired'] else ''}) score {s['score']}: "
                      f"\"{s['title']}\" - {s['views']} views in {s['age_h']} h by {s['clippers']} clipper(s), "
-                     f"{s['duration']:.0f} s, {s['hook_type']} - {s['url']}")
+                     f"{s['duration']:.0f} s, {s['hook_type']}, {s.get('game', '')} - {s['url']}")
     if not ranked:
         lines.append("No new GTA 6 moments from the roster in this window.")
     open(os.path.join(out_dir, "latest.md"), "w").write("\n".join(lines) + "\n")

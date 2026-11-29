@@ -216,7 +216,25 @@
    "worst",
    "terrible",
    "so bad",
-   "fail"
+   "fail",
+   "no way",
+   "caught",
+   "exposed",
+   "prank",
+   "surprise",
+   "scared",
+   "jumped",
+   "fell",
+   "broke",
+   "call",
+   "girlfriend",
+   "argument",
+   "roast",
+   "dance",
+   "challenge",
+   "bet",
+   "won",
+   "lost"
   ]
  },
  "skip_words": [
@@ -251,12 +269,26 @@
   " ass?",
   " ass.",
   " ass,",
-  "a$$"
+  "a$$",
+  "mv ",
+  "music video",
+  "trailer",
+  "diss track",
+  "reacts to",
+  "reacting to",
+  "react to"
  ],
  "min_duration": 12,
  "ideal_duration": [
   20,
   60
  ],
- "_updated": "2026-11-27 Analyst: theburntpeanut 1.2 -> 1.3, missmikkaa 0.7 -> 0.8"
+ "_updated": "2026-11-29 main chat: go wider (wide_logins), story/skip words for non-game moments",
+ "wide_logins": [
+  "kaicenat",
+  "lacy",
+  "theburntpeanut",
+  "jasontheween"
+ ],
+ "_wide_note": "11-29 Justin 'let's do it' (go wider): clips and live streams from these streamers count in ANY category (Just Chatting, other games), not only GTA 6. Everyone else stays GTA 6 only. Speed is wide too but lives on YouTube (Live Clipper checks him separately)."
 }
