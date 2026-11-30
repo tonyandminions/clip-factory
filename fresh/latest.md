@@ -1,11 +1,11 @@
-# Fresh pick shortlist 2026-11-29_2036 ET (last 24 h, Twitch official API)
+# Fresh pick shortlist 2026-11-30_0845 ET (last 24 h, Twitch official API)
 
-Live and worth clipping now (GTA 6, or a wide streamer on anything): jasontheween [VALORANT, 15152], lacy [Just Chatting, 13408], realkatieb [Grand Theft Auto VI, 5800]
-Roster live now (any game): jasontheween - VALORANT (15152), lacy - Just Chatting (13408), realkatieb - Grand Theft Auto VI (5800)
-What the roster's clips are about (last 24 h): Grand Theft Auto VI 32% (125), Just Chatting 28% (114), Fortnite 15% (61), VALORANT 7% (27), Halo Infinite 7% (26), ROBLOX 6% (23), QSMP 4% (16), Minecraft 0% (1), IRL 0% (1)
+Live and worth clipping now (GTA 6, or a wide streamer on anything): nobody
+Roster live now (any game): nobody
+What the roster's clips are about (last 24 h): Grand Theft Auto VI 39% (156), Just Chatting 25% (99), Fortnite 13% (50), VALORANT 9% (35), ROBLOX 5% (18), QSMP 4% (17), Halo Infinite 4% (16), IRL 1% (2), ROB RUN 1% (2), Gartic Phone 0% (1), WARDOGS 0% (1)
 
-1. **Lacy** (LACY) score 28.54: "lacy" - 23 views in 1.0 h by 2 clipper(s), 57 s, other, VALORANT - https://www.twitch.tv/lacy/clip/PolishedNiceSpaghettiNerfRedBlaster-4YleRv1OpaNAp3qz
-2. **jasontheween** (JasonTheWeen) score 27.43: "PROD ASKING OTHERS TO TAKE ACCOUNTABILITY." - 124 views in 0.7 h by 1 clipper(s), 30 s, other, VALORANT - https://www.twitch.tv/jasontheween/clip/BovineBlushingOctopusCclamChamp-bOXhaqMTPWr5Z9QL
-3. **Lacy** (LACY) score 27.18: "LMAOO" - 14 views in 0.5 h by 1 clipper(s), 33 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/PlacidPleasantYakTBCheesePull-yLF3oUrEsJKqMLCi
-4. **Lacy** (LACY) score 26.8: "Lacy uninstalling VALORANT" - 38 views in 0.9 h by 1 clipper(s), 34 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/FunnyTawdryStorkImGlitch-X6R0xPBqgdO4YLFO
-5. **Lacy** (LACY) score 25.8: "LOL" - 14 views in 0.5 h by 1 clipper(s), 14 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/DoubtfulArtisticWitchNinjaGrumpy-zTgZC5_CshamERgQ
+1. **yourragegaming** (YourRAGE) score 21.41: "😭😭😭" - 72 views in 3.0 h by 2 clipper(s), 30 s, other, Grand Theft Auto VI - https://www.twitch.tv/yourragegaming/clip/ClearSpunkyJamYouWHY-KqvYnFHRsAlN6nld
+2. **Lacy** (LACY) score 20.93: "a" - 463 views in 15.3 h by 2 clipper(s), 33 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/AmusedSillyMilkKappaClaus-bGr5Yh14IWMEtUH8
+3. **Lacy** (LACY) score 18.03: "LMAOO" - 125 views in 12.5 h by 2 clipper(s), 33 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/PlacidPleasantYakTBCheesePull-yLF3oUrEsJKqMLCi
+4. **jasontheween** (JasonTheWeen) score 17.45: "MAIL" - 817 views in 12.0 h by 1 clipper(s), 20 s, other, VALORANT - https://www.twitch.tv/jasontheween/clip/PluckyJoyousHamPogChamp-VVMnar0Yac9sVlqc
+5. **Lacy** (LACY) score 17.42: "brim" - 258 views in 13.2 h by 2 clipper(s), 19 s, other, VALORANT - https://www.twitch.tv/lacy/clip/EndearingPatientMangetoutDxCat-yKv0QoQexMjHUhTC
