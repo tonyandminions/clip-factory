@@ -46,13 +46,14 @@
   },
   "jasontheween": {
    "campaign": "JasonTheWeen",
-   "weight": 1.1,
+   "weight": 1.2,
    "until": "2026-11-30",
    "platforms": [
     "tiktok",
     "youtube",
     "facebook"
-   ]
+   ],
+   "note": "11-29 night (Analyst): 1.1 -> 1.2 - 'GTA 6 has its own Instagram' FB 398 -> 802 at ~55 h (best Reel of the last 72 h); wide streamer from 11-29. Campaign ends 11-30 (expired_weight applies after)."
   },
   "asianjeff": {
    "campaign": "AsianJeff",
@@ -195,7 +196,9 @@
    "adopt",
    "animal",
    "sell",
-   "stolen"
+   "stolen",
+   "fight back",
+   "fights back"
   ],
   "story": [
    "explain",
@@ -283,7 +286,7 @@
   20,
   60
  ],
- "_updated": "2026-11-29 main chat: go wider (wide_logins), story/skip words for non-game moments",
+ "_updated": "2026-11-29 Analyst nightly: jasontheween 1.1 -> 1.2; hook words + 'fight back', 'fights back' (BP DriverFightsBack TT 42% avg watch, 23% search)",
  "wide_logins": [
   "kaicenat",
   "lacy",
