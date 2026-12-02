@@ -45,15 +45,14 @@
    "note": "check the transcript for slurs"
   },
   "jasontheween": {
-   "campaign": "JasonTheWeen",
+   "campaign": "growth",
    "weight": 1.2,
-   "until": "2026-11-30",
    "platforms": [
     "tiktok",
     "youtube",
     "facebook"
    ],
-   "note": "11-29 night (Analyst): 1.1 -> 1.2 - 'GTA 6 has its own Instagram' FB 398 -> 802 at ~55 h (best Reel of the last 72 h); wide streamer from 11-29. Campaign ends 11-30 (expired_weight applies after)."
+   "note": "11-29 night (Analyst): 1.1 -> 1.2 - 'GTA 6 has its own Instagram' FB 398 -> 802 at ~55 h (best Reel of the last 72 h); wide streamer from 11-29. Campaign ends 11-30 (expired_weight applies after). | 12-01 night (Analyst): campaign ended 11-30, so expired_weight (0.6) would have kicked in -> moved to 'growth' at 1.2 instead: he is a GO WIDER streamer and 'GTA 6 has its own Instagram' (804 FB at 72 h) is our best Reel of the last week. Growth only now: never submit, no Content Rewards reminder."
   },
   "asianjeff": {
    "campaign": "AsianJeff",
@@ -286,7 +285,7 @@
   20,
   60
  ],
- "_updated": "2026-11-29 Analyst nightly: jasontheween 1.1 -> 1.2; hook words + 'fight back', 'fights back' (BP DriverFightsBack TT 42% avg watch, 23% search)",
+ "_updated": "2026-12-01 Analyst nightly: jasontheween campaign ended 11-30 -> 'growth' at weight 1.2 (no expiry drop to 0.6); other weights unchanged (no new posts since 11-28)",
  "wide_logins": [
   "kaicenat",
   "lacy",
