@@ -353,7 +353,7 @@
     "facebook"
    ],
    "metricool_uuid": "8303636960221415370",
-   "note": "Scheduler 11-25 night: FB 11-26 16:10 (growth). TikTok card version still unused (mechanic, usable to ~12-03)"
+   "note": "Scheduler 11-25 night: FB 11-26 16:10 (growth). TikTok card version still unused (mechanic, usable to ~12-03) | Analyst 12-02 night: recommend the TikTok card version 12-03 12:10 (last usable day; FB 999 at 72 h). Not scheduled by the Analyst."
   },
   {
    "name": "AJ_L3",
@@ -504,7 +504,7 @@
     "line": "He steals a car and the driver drags him out and beats him up."
    },
    "priority": 2,
-   "note": "Scheduler 11-25 night: planned TikTok 11-27 18:10 (explainer version) but the Metricool create was blocked by this run's permission check; still ready. | Scheduler 11-26 night: TikTok 11-28 12:10 (explainer version run-97), Metricool uuid -5667054557949243932. FB/YT still open for a later day.",
+   "note": "Scheduler 11-25 night: planned TikTok 11-27 18:10 (explainer version) but the Metricool create was blocked by this run's permission check; still ready. | Scheduler 11-26 night: TikTok 11-28 12:10 (explainer version run-97), Metricool uuid -5667054557949243932. FB/YT still open for a later day. | Analyst 12-02 night: recommend Facebook 12-03 18:10 (mechanic window from the 11-19 moment closes ~12-03; best TikTok 589, never on FB). Not scheduled by the Analyst.",
    "platforms_scheduled": "TT"
   },
   {
