@@ -350,10 +350,14 @@
    },
    "priority": 2,
    "scheduled_platforms": [
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "metricool_uuid": "8303636960221415370",
-   "note": "Scheduler 11-25 night: FB 11-26 16:10 (growth). TikTok card version still unused (mechanic, usable to ~12-03) | Analyst 12-02 night: recommend the TikTok card version 12-03 12:10 (last usable day; FB 999 at 72 h). Not scheduled by the Analyst."
+   "note": "Scheduler 11-25 night: FB 11-26 16:10 (growth). TikTok card version still unused (mechanic, usable to ~12-03) | Analyst 12-02 night: recommend the TikTok card version 12-03 12:10 (last usable day; FB 999 at 72 h). Not scheduled by the Analyst. | Scheduler 12-02 night: TikTok card version (run-97) scheduled 12-03 12:10, TikTok only (zero-supply rule; within 14-day mechanic window), Metricool uuid 5723555066724501252.",
+   "slot_tiktok": "2026-12-03 12:10",
+   "metricool_uuid_tiktok": "5723555066724501252",
+   "x_slot": "2026-12-03 10:10 (by hand)"
   },
   {
    "name": "AJ_L3",
@@ -504,8 +508,10 @@
     "line": "He steals a car and the driver drags him out and beats him up."
    },
    "priority": 2,
-   "note": "Scheduler 11-25 night: planned TikTok 11-27 18:10 (explainer version) but the Metricool create was blocked by this run's permission check; still ready. | Scheduler 11-26 night: TikTok 11-28 12:10 (explainer version run-97), Metricool uuid -5667054557949243932. FB/YT still open for a later day. | Analyst 12-02 night: recommend Facebook 12-03 18:10 (mechanic window from the 11-19 moment closes ~12-03; best TikTok 589, never on FB). Not scheduled by the Analyst.",
-   "platforms_scheduled": "TT"
+   "note": "Scheduler 11-25 night: planned TikTok 11-27 18:10 (explainer version) but the Metricool create was blocked by this run's permission check; still ready. | Scheduler 11-26 night: TikTok 11-28 12:10 (explainer version run-97), Metricool uuid -5667054557949243932. FB/YT still open for a later day. | Analyst 12-02 night: recommend Facebook 12-03 18:10 (mechanic window from the 11-19 moment closes ~12-03; best TikTok 589, never on FB). Not scheduled by the Analyst. | Scheduler 12-02 night: Facebook Reel 12-03 15:10 (card version run-97 per facebook.originality; 15:10 not 18:10 so it stays inside the 14-day window and 3 h clear of a Fresh Pick at 18:10), Metricool uuid -7904846996916319728.",
+   "platforms_scheduled": "TT FB",
+   "slot_facebook": "2026-12-03 15:10",
+   "metricool_uuid_facebook": "-7904846996916319728"
   },
   {
    "name": "MIKKAA_HeliSteal",
@@ -609,7 +615,8 @@
     "facebook",
     "tiktok"
    ],
-   "metricool_uuid": "-4937070235410545965 (YT+FB), -4378543057198756054 (TT)"
+   "metricool_uuid": "-4937070235410545965 (YT+FB), -4378543057198756054 (TT)",
+   "x_slot": "2026-12-03 15:10 (by hand)"
   },
   {
    "name": "LIVE_MIKKAA_SpikeStrip",

@@ -1341,7 +1341,8 @@
    "status": "scheduled",
    "date": "2026-11-26 16:10",
    "caption": "MissMikkaa found out GTA 6 alligators fight each other in the wild",
-   "platforms": "FB"
+   "platforms": "FB TT",
+   "tt": "2026-12-03 12:10"
   },
   {
    "name": "LACY_PolarBear",
@@ -1365,8 +1366,9 @@
    "status": "scheduled",
    "date": "2026-11-28 12:10",
    "caption": "GTA 6 drivers fight back when you steal their car",
-   "platforms": "TT",
-   "x": "2026-11-27 18:10 (by hand)"
+   "platforms": "TT FB",
+   "x": "2026-11-27 18:10 (by hand)",
+   "fb": "2026-12-03 15:10"
   }
  ],
  "_note_x": "X (@tonyandminions, native-scheduled) is its own platform: a moment already on TT/IG/YT/FB can go on X once. 'x' = when it went/goes on X. Never post a moment on X twice."
