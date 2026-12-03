@@ -1,11 +1,11 @@
-# Fresh pick shortlist 2026-12-03_1435 ET (last 24 h, Twitch official API)
+# Fresh pick shortlist 2026-12-03_1735 ET (last 24 h, Twitch official API)
 
-Live and worth clipping now (GTA 6, or a wide streamer on anything): missmikkaa [Grand Theft Auto VI, 5814]
-Roster live now (any game): realkatieb - Minecraft (8542), missmikkaa - Grand Theft Auto VI (5814), asianjeff - Fortnite (161)
-What the roster's clips are about (last 24 h): Just Chatting 39% (151), Grand Theft Auto VI 30% (115), ROBLOX 13% (50), ROB RUN 13% (49), Fortnite 2% (9), Rainbow Six Siege 1% (4), Minecraft 1% (3), Call of Duty: Warzone 1% (2), VALORANT 0% (1)
+Live and worth clipping now (GTA 6, or a wide streamer on anything): lacy [Fortnite, 14737], jasontheween [Fortnite, 9065], missmikkaa [Grand Theft Auto VI, 4381]
+Roster live now (any game): clix - Just Chatting (18180), lacy - Fortnite (14737), realkatieb - QSMP (10494), jasontheween - Fortnite (9065), missmikkaa - Grand Theft Auto VI (4381), asianjeff - Fortnite (152)
+What the roster's clips are about (last 24 h): Just Chatting 36% (155), Grand Theft Auto VI 26% (111), ROBLOX 12% (51), ROB RUN 12% (49), Fortnite 8% (36), Minecraft 2% (10), Music 1% (6), QSMP 1% (6), Call of Duty: Warzone 0% (2)
 
-1. **TheBurntPeanut** (growth) score 22.5: "Cops Confiscate 6M from P" - 122 views in 12.1 h by 2 clipper(s), 56 s, mechanic, ROB RUN - https://www.twitch.tv/theburntpeanut/clip/AstuteReliableVultureDeIlluminati-AzqaPLy5PN1VlcEN
-2. **Lacy** (LACY) score 21.9: "a" - 2894 views in 21.8 h by 3 clipper(s), 60 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/KitschyDeterminedChinchillaPrimeMe-MImyVPAx1dOFigvo
-3. **KaiCenat** (growth) score 21.07: "Kai plane escape" - 11 views in 1.8 h by 1 clipper(s), 60 s, mechanic, Grand Theft Auto VI - https://www.twitch.tv/kaicenat/clip/KathishStupidSkunkBuddhaBar-LthnbV3ZeegM09t9
-4. **KaiCenat** (growth) score 19.55: "Kai plane landing" - 8 views in 1.7 h by 1 clipper(s), 60 s, mechanic, Grand Theft Auto VI - https://www.twitch.tv/kaicenat/clip/SuspiciousJoyousStaplePicoMause-c3Qh8ZFGJqJT1NSV
-5. **yourragegaming** (YourRAGE) score 17.74: "wtf 😆😆" - 114 views in 11.8 h by 3 clipper(s), 30 s, story, Grand Theft Auto VI - https://www.twitch.tv/yourragegaming/clip/IntelligentCrackyPlumberGOWSkull-9t0_Sjqb-23zXxVD
+1. **Lacy** (LACY) score 33.05: "calling u a bit" - 67 views in 1.9 h by 2 clipper(s), 30 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/OddSolidEmuDuDudu-QrBl3URmQ3C_9HvM
+2. **Lacy** (LACY) score 31.36: "LEAK DRAKE SQUADS" - 56 views in 1.4 h by 2 clipper(s), 30 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/RoughCorrectStingrayBrokeBack-sS6eC7w1sGhh-0pe
+3. **Lacy** (LACY) score 26.16: "DRAKE IS COMING TO FORTNITE!!!!" - 60 views in 1.5 h by 1 clipper(s), 30 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/BraveDistinctPonyANELE-gMVTCktfI_TeiO0Z
+4. **Lacy** (LACY) score 25.88: "TRAIN GOT TO MUCH MONEY LOL. WE BOUT TO SEE PRIME PETER" - 14 views in 1.5 h by 1 clipper(s), 30 s, mechanic, Just Chatting - https://www.twitch.tv/lacy/clip/PiliableAntediluvianDadLeeroyJenkins-ytzqWnZU5uzk37yO
+5. **Lacy** (LACY) score 22.31: "clix caught in 4k!" - 11 views in 0.9 h by 1 clipper(s), 21 s, story, Fortnite - https://www.twitch.tv/lacy/clip/IcyEmpathicPenguinPanicBasket-JmGeBstOdEp9Up-A
