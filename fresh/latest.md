@@ -1,11 +1,11 @@
-# Fresh pick shortlist 2026-12-07_2035 ET (last 24 h, Twitch official API)
+# Fresh pick shortlist 2026-12-09_1436 ET (last 24 h, Twitch official API)
 
-Live and worth clipping now (GTA 6, or a wide streamer on anything): kaicenat [Just Chatting, 38804], realkatieb [Grand Theft Auto VI, 4502]
-Roster live now (any game): kaicenat - Just Chatting (38804), clix - Fortnite (13493), realkatieb - Grand Theft Auto VI (4502), asianjeff - Fortnite (153), bobby_vanriper - Minecraft (37)
-What the roster's clips are about (last 24 h): Fortnite 41% (112), Just Chatting 26% (71), Grand Theft Auto VI 17% (45), ROB RUN 11% (30), Minecraft 2% (6), no category 1% (2), ARC Raiders 1% (2), Debauchery & Magic 0% (1), IRL 0% (1)
+Live and worth clipping now (GTA 6, or a wide streamer on anything): missmikkaa [Grand Theft Auto VI, 4825]
+Roster live now (any game): realkatieb - Fortnite (7762), missmikkaa - Grand Theft Auto VI (4825)
+What the roster's clips are about (last 24 h): Just Chatting 37% (119), Fortnite 31% (100), Grand Theft Auto VI 16% (53), QSMP 12% (40), Minecraft 2% (5), Guns of Eschaton 1% (4), no category 1% (2), ROB RUN 0% (1), IRL 0% (1), ROBLOX 0% (1)
 
-1. **KaiCenat** (growth) score 38.29: "secret out" - 8 views in 0.5 h by 3 clipper(s), 30 s, mechanic, Just Chatting - https://www.twitch.tv/kaicenat/clip/WonderfulVictoriousAlpacaLitty-PXxZLZGW60J8CAI4
-2. **KaiCenat** (growth) score 33.44: "Thank You❤️" - 6 views in 0.5 h by 2 clipper(s), 60 s, mechanic, Just Chatting - https://www.twitch.tv/kaicenat/clip/HyperAffluentSeahorseCmonBruh-Z9MMnQ0ijCxTcArR
-3. **KaiCenat** (growth) score 27.42: "?" - 9 views in 0.5 h by 2 clipper(s), 60 s, other, Just Chatting - https://www.twitch.tv/kaicenat/clip/ClearBreakablePassionfruitCeilingCat-SmmesZjHBom_FjsA
-4. **KaiCenat** (growth) score 26.89: "kai is being in a marvel movie thanking the fans" - 5 views in 0.5 h by 1 clipper(s), 30 s, mechanic, Just Chatting - https://www.twitch.tv/kaicenat/clip/BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq
-5. **KaiCenat** (growth) score 25.13: "?" - 6 views in 0.5 h by 2 clipper(s), 60 s, other, Just Chatting - https://www.twitch.tv/kaicenat/clip/AgreeableResourcefulRedpandaAllenHuhu-nwTQaAsPHdUsM5WB
+1. **Lacy** (LACY) score 24.15: "Braeden crashes." - 1805 views in 17.5 h by 2 clipper(s), 30 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/AmericanHotBulgogiBibleThump-Evj5fPtHCE1Z8nMg
+2. **Lacy** (LACY) score 23.87: "Crashed LOL" - 1309 views in 18.6 h by 3 clipper(s), 21 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/CrackyCalmMoonANELE-zQ241dKS2kl2dNBa
+3. **TheBurntPeanut** (growth) score 18.24: "Gingy What is your Fortnite Name?!" - 576 views in 17.3 h by 2 clipper(s), 29 s, other, Fortnite - https://www.twitch.tv/theburntpeanut/clip/TransparentKathishSlothBudStar-vRonNAI5hMoRLTbk
+4. **MissMikkaa** (growth) score 17.76: "When the foam party goes horribly wrong...." - 20 views in 0.9 h by 2 clipper(s), 40 s, story, Grand Theft Auto VI - https://www.twitch.tv/missmikkaa/clip/BraveBoldDelicataChefFrank-mQ_rB2H32-OjKcZL
+5. **MissMikkaa** (growth) score 16.44: "Why can't you focus Mikkaa?" - 7 views in 0.5 h by 2 clipper(s), 36 s, story, Grand Theft Auto VI - https://www.twitch.tv/missmikkaa/clip/TenuousEphemeralLEDDatBoi-b-V8N4rCYE6z4dqF
