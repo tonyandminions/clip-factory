@@ -1,11 +1,11 @@
-# Fresh pick shortlist 2026-12-10_1004 ET (last 24 h, Twitch official API)
+# Fresh pick shortlist 2026-12-10_1433 ET (last 24 h, Twitch official API)
 
-Live and worth clipping now (GTA 6, or a wide streamer on anything): kaicenat [Movie Night, 38174]
-Roster live now (any game): kaicenat - Movie Night (38174), missmikkaa - Amnesia: The Dark Descent (68)
-What the roster's clips are about (last 24 h): Just Chatting 35% (113), Fortnite 24% (76), Grand Theft Auto VI 16% (53), Movie Night 12% (38), The Isle 8% (27), ROBLOX 3% (11), QSMP 1% (3), ROB RUN 1% (2)
+Live and worth clipping now (GTA 6, or a wide streamer on anything): kaicenat [Movie Night, 89669]
+Roster live now (any game): kaicenat - Movie Night (89669), realkatieb - QSMP (11562), missmikkaa - Amnesia: The Dark Descent (3682)
+What the roster's clips are about (last 24 h): Just Chatting 35% (114), Fortnite 23% (73), Grand Theft Auto VI 16% (51), Movie Night 12% (39), The Isle 9% (29), ROBLOX 3% (11), Amnesia: The Dark Descent 1% (4), ROB RUN 1% (2), QSMP 0% (1)
 
-1. **KaiCenat** (growth) score 41.32: "Marvel put Kai's actual height on his official S.H.I.E.L.D. ID" - 1851 views in 8.9 h by 2 clipper(s), 53 s, mechanic, Movie Night - https://www.twitch.tv/kaicenat/clip/ExquisiteWildStarGrammarKing-h2eM1WC1xnNdoBTI
-2. **KaiCenat** (growth) score 32.46: "Avengers will assemble on Kai's stream! 😲 🔥 ⭐ on Dec 12 12pm EST!" - 1251 views in 15.7 h by 3 clipper(s), 29 s, mechanic, Movie Night - https://www.twitch.tv/kaicenat/clip/RoughMotionlessFishSmoocherZ-ih8Cv2_xLu5l2LHj
-3. **KaiCenat** (growth) score 27.26: "Wolverine uses his powers 👏" - 2164 views in 15.3 h by 2 clipper(s), 55 s, other, Movie Night - https://www.twitch.tv/kaicenat/clip/BlindingPlainClipsdadChocolateRain-rTu9XnHh84Gy30he
-4. **KaiCenat** (growth) score 25.46: "Peak X-Men Dialogue 🔥" - 2462 views in 13.8 h by 1 clipper(s), 58 s, other, Movie Night - https://www.twitch.tv/kaicenat/clip/RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm
-5. **TheBurntPeanut** (growth) score 24.33: "hutch and drac jump off a bridge.." - 300 views in 12.3 h by 3 clipper(s), 22 s, story, The Isle - https://www.twitch.tv/theburntpeanut/clip/CorrectCautiousCourgetteJebaited-hfOMyvCPRhtphYpO
+1. **KaiCenat** (growth) score 35.91: "Marvel put Kai's actual height on his official S.H.I.E.L.D. ID" - 2392 views in 13.4 h by 2 clipper(s), 53 s, mechanic, Movie Night - https://www.twitch.tv/kaicenat/clip/ExquisiteWildStarGrammarKing-h2eM1WC1xnNdoBTI
+2. **KaiCenat** (growth) score 27.52: "Avengers will assemble on Kai's stream! 😲 🔥 ⭐ on Dec 12 12pm EST!" - 1427 views in 20.2 h by 3 clipper(s), 29 s, mechanic, Movie Night - https://www.twitch.tv/kaicenat/clip/RoughMotionlessFishSmoocherZ-ih8Cv2_xLu5l2LHj
+3. **KaiCenat** (growth) score 23.18: "Wolverine uses his powers 👏" - 2549 views in 19.8 h by 2 clipper(s), 55 s, other, Movie Night - https://www.twitch.tv/kaicenat/clip/BlindingPlainClipsdadChocolateRain-rTu9XnHh84Gy30he
+4. **TheBurntPeanut** (growth) score 22.49: "hutch and drac jump off a bridge.." - 381 views in 16.8 h by 3 clipper(s), 22 s, story, The Isle - https://www.twitch.tv/theburntpeanut/clip/CorrectCautiousCourgetteJebaited-hfOMyvCPRhtphYpO
+5. **TheBurntPeanut** (growth) score 21.91: "uh oh" - 343 views in 16.6 h by 4 clipper(s), 30 s, other, The Isle - https://www.twitch.tv/theburntpeanut/clip/SmellyExuberantPhoneTTours-wru9H0Tkxq5KWM-B
