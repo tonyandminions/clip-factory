@@ -1,0 +1,921 @@
+{
+ "scanned_at": "2026-12-10T01:33:55.009361+00:00",
+ "hours": 24,
+ "live_on_gta6": [
+  "kaicenat",
+  "theburntpeanut"
+ ],
+ "live_detail": [
+  {
+   "login": "kaicenat",
+   "game": "Movie Night",
+   "viewers": 83626,
+   "wide": true
+  },
+  {
+   "login": "theburntpeanut",
+   "game": "The Isle",
+   "viewers": 34849,
+   "wide": true
+  }
+ ],
+ "roster_live_now": [
+  {
+   "login": "kaicenat",
+   "game": "Movie Night",
+   "viewers": 83626,
+   "title": "\ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: X2: X-Men United\ud83c\udf7f"
+  },
+  {
+   "login": "theburntpeanut",
+   "game": "The Isle",
+   "viewers": 34849,
+   "title": "THE ISLE | w/ HUTCH & DRAC | ME & MY RAPTOR FAMILY | RARRRRRRH | #BUNGULATE"
+  },
+  {
+   "login": "clix",
+   "game": "Just Chatting",
+   "viewers": 5683,
+   "title": "\ud83c\udf84 CLIXMAS DAY 6 \ud83c\udf84 THE PROFESSOR, CAM HAZZARD \ud83c\udf84 BWW DAY \ud83c\udf84 WISHLISTS LATER \ud83c\udf84 COME NOW \ud83c\udf84 3 Gi"
+  },
+  {
+   "login": "asianjeff",
+   "game": "Fortnite",
+   "viewers": 176,
+   "title": "DUO TOURNAMENT W MY EX DUO 165 /365  | !newvid"
+  }
+ ],
+ "roster_game_mix": [
+  {
+   "_id": "33214",
+   "game": "Fortnite",
+   "clips": 108,
+   "clip_views": 5180,
+   "streamers": [
+    "asianjeff",
+    "clix",
+    "jasontheween",
+    "kaicenat",
+    "lacy",
+    "realkatieb",
+    "theburntpeanut"
+   ],
+   "share": 0.35
+  },
+  {
+   "_id": "509658",
+   "game": "Just Chatting",
+   "clips": 94,
+   "clip_views": 5160,
+   "streamers": [
+    "clix",
+    "jasontheween",
+    "kaicenat",
+    "lacy",
+    "yourragegaming"
+   ],
+   "share": 0.31
+  },
+  {
+   "_id": "1867279146",
+   "game": "Grand Theft Auto VI",
+   "clips": 53,
+   "clip_views": 801,
+   "streamers": [
+    "bobby_vanriper",
+    "kaicenat",
+    "missmikkaa",
+    "yourragegaming"
+   ],
+   "share": 0.17
+  },
+  {
+   "_id": "1832161062",
+   "game": "Movie Night",
+   "clips": 25,
+   "clip_views": 1219,
+   "streamers": [
+    "kaicenat"
+   ],
+   "share": 0.08
+  },
+  {
+   "_id": "1422023940",
+   "game": "QSMP",
+   "clips": 11,
+   "clip_views": 163,
+   "streamers": [
+    "realkatieb"
+   ],
+   "share": 0.04
+  },
+  {
+   "_id": "23020",
+   "game": "ROBLOX",
+   "clips": 11,
+   "clip_views": 16,
+   "streamers": [
+    "kreekcraft"
+   ],
+   "share": 0.04
+  },
+  {
+   "_id": "",
+   "game": "no category",
+   "clips": 2,
+   "clip_views": 26,
+   "streamers": [
+    "clix"
+   ],
+   "share": 0.01
+  },
+  {
+   "_id": "490948",
+   "game": "The Isle",
+   "clips": 2,
+   "clip_views": 25,
+   "streamers": [
+    "theburntpeanut"
+   ],
+   "share": 0.01
+  },
+  {
+   "_id": "27471",
+   "game": "Minecraft",
+   "clips": 2,
+   "clip_views": 3,
+   "streamers": [
+    "bobby_vanriper"
+   ],
+   "share": 0.01
+  }
+ ],
+ "top": [
+  {
+   "score": 51.47,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "Avengers will assemble on Kai's stream! \ud83d\ude32 \ud83d\udd25 \u2b50 on Dec 12 12pm EST!",
+   "all_titles": "Avengers will assemble on Kai's stream! \ud83d\ude32 \ud83d\udd25 \u2b50 on Dec 12 12pm EST! | w | Kai x Avengers (x mom)",
+   "views": 446,
+   "clippers": 3,
+   "age_h": 2.2,
+   "views_per_h": 206,
+   "duration": 28.7,
+   "url": "https://www.twitch.tv/kaicenat/clip/RoughMotionlessFishSmoocherZ-ih8Cv2_xLu5l2LHj",
+   "clip": "RoughMotionlessFishSmoocherZ-ih8Cv2_xLu5l2LHj",
+   "vod": "2954217358",
+   "vod_offset": 1029,
+   "created_at": "2026-12-09T23:27:30Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fad9c498-6ddb-45df-bc0e-2ca4a522dba6/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 23.16,
+    "clippers": 6.34,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.95,
+   "game": "Movie Night"
+  },
+  {
+   "score": 41.09,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "Wolverine uses his powers \ud83d\udc4f",
+   "all_titles": "Wolverine uses his powers \ud83d\udc4f | riveting commentary",
+   "views": 389,
+   "clippers": 2,
+   "age_h": 1.8,
+   "views_per_h": 221,
+   "duration": 54.7,
+   "url": "https://www.twitch.tv/kaicenat/clip/BlindingPlainClipsdadChocolateRain-rTu9XnHh84Gy30he",
+   "clip": "BlindingPlainClipsdadChocolateRain-rTu9XnHh84Gy30he",
+   "vod": "2954217358",
+   "vod_offset": 2586,
+   "created_at": "2026-12-10T00:30:26Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/45cbff05-a8c6-475a-8f46-577d8742b11d/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 23.47,
+    "clippers": 4.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.96,
+   "game": "Movie Night"
+  },
+  {
+   "score": 38.13,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "Peak X-Men Dialogue \ud83d\udd25",
+   "all_titles": "Peak X-Men Dialogue \ud83d\udd25",
+   "views": 141,
+   "clippers": 1,
+   "age_h": 0.5,
+   "views_per_h": 282,
+   "duration": 57.9,
+   "url": "https://www.twitch.tv/kaicenat/clip/RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
+   "clip": "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
+   "vod": "2954217358",
+   "vod_offset": 7446,
+   "created_at": "2026-12-10T01:15:28Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b5f3b9c0-9f2a-4527-b387-47a70b6f0163/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 24.52,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.99,
+   "game": "Movie Night"
+  },
+  {
+   "score": 32.07,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "kai makes history",
+   "all_titles": "kai makes history | kai",
+   "views": 27,
+   "clippers": 2,
+   "age_h": 2.3,
+   "views_per_h": 12,
+   "duration": 60,
+   "url": "https://www.twitch.tv/kaicenat/clip/HorribleThoughtfulSlothDeIlluminati-6e58u-7SNexpz8SJ",
+   "clip": "HorribleThoughtfulSlothDeIlluminati-6e58u-7SNexpz8SJ",
+   "vod": "2954217358",
+   "vod_offset": 564,
+   "created_at": "2026-12-09T23:16:09Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5b3a63b4-dd6d-45f2-b1d3-db3733aac0ca/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 11.06,
+    "clippers": 4.0,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.95,
+   "game": "Movie Night"
+  },
+  {
+   "score": 26.41,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "kai makes history",
+   "all_titles": "kai makes history",
+   "views": 25,
+   "clippers": 1,
+   "age_h": 2.3,
+   "views_per_h": 11,
+   "duration": 29.9,
+   "url": "https://www.twitch.tv/kaicenat/clip/SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
+   "clip": "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
+   "vod": "2954217358",
+   "vod_offset": 736,
+   "created_at": "2026-12-09T23:17:55Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/da4c0adc-ddbf-475a-bf27-48db2a192580/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 10.8,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.95,
+   "game": "Movie Night"
+  }
+ ],
+ "others": [
+  {
+   "score": 24.76,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "kai cenat is going to stream marvel movies in the best QUALITY",
+   "all_titles": "kai cenat is going to stream marvel movies in the best QUALITY",
+   "views": 16,
+   "clippers": 1,
+   "age_h": 2.0,
+   "views_per_h": 8,
+   "duration": 30,
+   "url": "https://www.twitch.tv/kaicenat/clip/ShinyVictoriousPeafowlPraiseIt-6j0AzRy0NQb-LQf7",
+   "clip": "ShinyVictoriousPeafowlPraiseIt-6j0AzRy0NQb-LQf7",
+   "vod": "2954217358",
+   "vod_offset": 1550,
+   "created_at": "2026-12-09T23:31:43Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9af26773-2718-4f9b-a72c-8ab042d1c53d/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 9.47,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.96,
+   "game": "Movie Night"
+  },
+  {
+   "score": 24.22,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "suprise?",
+   "all_titles": "suprise? | wwww",
+   "views": 27,
+   "clippers": 2,
+   "age_h": 2.2,
+   "views_per_h": 12,
+   "duration": 59.9,
+   "url": "https://www.twitch.tv/kaicenat/clip/EntertainingDreamyPartridgeTTours-tZOrj-WaUv2LesEw",
+   "clip": "EntertainingDreamyPartridgeTTours-tZOrj-WaUv2LesEw",
+   "vod": "2954217358",
+   "vod_offset": 858,
+   "created_at": "2026-12-09T23:20:15Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6b7a404e-aba4-40b1-a68f-4e0703905ff6/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 11.15,
+    "clippers": 4.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.95,
+   "game": "Movie Night"
+  },
+  {
+   "score": 22.45,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "khi makes history",
+   "all_titles": "khi makes history",
+   "views": 54,
+   "clippers": 1,
+   "age_h": 2.3,
+   "views_per_h": 23,
+   "duration": 30,
+   "url": "https://www.twitch.tv/kaicenat/clip/ConsiderateKindPotPicoMause-k7rU-ijwqq8o9mV3",
+   "clip": "ConsiderateKindPotPicoMause-k7rU-ijwqq8o9mV3",
+   "vod": "2954217358",
+   "vod_offset": 514,
+   "created_at": "2026-12-09T23:14:41Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/74bca88c-f2f3-4b6a-a6b9-04cffa647c7a/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 13.85,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.95,
+   "game": "Movie Night"
+  },
+  {
+   "score": 22.14,
+   "streamer": "theburntpeanut",
+   "name": "TheBurntPeanut",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-24 Justin: Burnt Peanut performs (launch-day 'vs GTA 6 traffic' 1,316 IG / 226 TT) -> weight 0.8 -> 1.1 (growth only, never submitted) | 11-25 Justin: \"burnt peanut gets views\" -> 1.1 -> 1.2; Live Clipper may spend credits on him (README ClipSpeed live route). | 11-27 night (Analyst): 1.2 -> 1.3 - 'found out you can sell stolen cars in GTA 6' TikTok 386, For You 0.97, 10 s avg of 23 s (best organic non-Speed TikTok since launch). | 11-30 night (Analyst): 1.3 -> 1.4 - BP holds our 2 best TikToks of the week (sell stolen cars 447, drivers fight back 417, For You 0.77-0.95) + FB car rules 376.",
+   "hook_type": "other",
+   "title": "Help!!!",
+   "all_titles": "Help!!!",
+   "views": 12,
+   "clippers": 1,
+   "age_h": 0.5,
+   "views_per_h": 24,
+   "duration": 12.6,
+   "url": "https://www.twitch.tv/theburntpeanut/clip/UnsightlyExquisiteNoodleDeIlluminati-qB8LNuHbQF4AYjCg",
+   "clip": "UnsightlyExquisiteNoodleDeIlluminati-qB8LNuHbQF4AYjCg",
+   "vod": "2954284600",
+   "vod_offset": 3175,
+   "created_at": "2026-12-10T01:20:11Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/edff10ec-781f-4fd3-9dd1-925eba086422/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "490948",
+   "points": {
+    "velocity": 13.98,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 0
+   },
+   "fresh": 0.99,
+   "game": "The Isle"
+  },
+  {
+   "score": 21.76,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "kai cenat watching xmen(2000)",
+   "all_titles": "kai cenat watching xmen(2000)",
+   "views": 7,
+   "clippers": 1,
+   "age_h": 1.7,
+   "views_per_h": 4,
+   "duration": 30,
+   "url": "https://www.twitch.tv/kaicenat/clip/TangentialInventiveWrenUnSane-n37BbmM2h4rhvZv3",
+   "clip": "TangentialInventiveWrenUnSane-n37BbmM2h4rhvZv3",
+   "vod": "2954217358",
+   "vod_offset": 2812,
+   "created_at": "2026-12-09T23:52:35Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bcdec4e8-242c-4273-9dd1-0cf0a27e812b/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 7.11,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.96,
+   "game": "Movie Night"
+  },
+  {
+   "score": 20.45,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "gg",
+   "all_titles": "gg",
+   "views": 7,
+   "clippers": 1,
+   "age_h": 0.5,
+   "views_per_h": 14,
+   "duration": 59.9,
+   "url": "https://www.twitch.tv/kaicenat/clip/SpotlessSecretiveStarPeoplesChamp-BZ_L3EnRGXStygrL",
+   "clip": "SpotlessSecretiveStarPeoplesChamp-BZ_L3EnRGXStygrL",
+   "vod": "2954217358",
+   "vod_offset": 8088,
+   "created_at": "2026-12-10T01:20:54Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/84864dd9-7735-44b0-823b-b922053ecf36/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 11.76,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.99,
+   "game": "Movie Night"
+  },
+  {
+   "score": 19.59,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "WWWWW",
+   "all_titles": "WWWWW",
+   "views": 6,
+   "clippers": 1,
+   "age_h": 0.5,
+   "views_per_h": 12,
+   "duration": 60,
+   "url": "https://www.twitch.tv/kaicenat/clip/TrustworthyGracefulNightingaleBudStar-7DAgQiwCOGUpfQq3",
+   "clip": "TrustworthyGracefulNightingaleBudStar-7DAgQiwCOGUpfQq3",
+   "vod": "2954217358",
+   "vod_offset": 7610,
+   "created_at": "2026-12-10T01:18:11Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cac37237-8b85-476e-862e-9096137aa6f1/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 11.14,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.99,
+   "game": "Movie Night"
+  },
+  {
+   "score": 19.3,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "w",
+   "all_titles": "w",
+   "views": 28,
+   "clippers": 1,
+   "age_h": 2.2,
+   "views_per_h": 13,
+   "duration": 60,
+   "url": "https://www.twitch.tv/kaicenat/clip/HungryMotionlessHawkRaccAttack-h4KhNeZ1Paz2ftKo",
+   "clip": "HungryMotionlessHawkRaccAttack-h4KhNeZ1Paz2ftKo",
+   "vod": "2954217358",
+   "vod_offset": 1082,
+   "created_at": "2026-12-09T23:23:59Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1e8c0a3f-337a-43c9-8fa7-e5f45e3e82b0/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 11.44,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.95,
+   "game": "Movie Night"
+  },
+  {
+   "score": 19.13,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "story",
+   "title": "Braeden crashes.",
+   "all_titles": "Braeden crashes. | dumbass tries doing a burnout LOL",
+   "views": 2199,
+   "clippers": 2,
+   "age_h": 23.5,
+   "views_per_h": 94,
+   "duration": 30,
+   "url": "https://www.twitch.tv/lacy/clip/AmericanHotBulgogiBibleThump-Evj5fPtHCE1Z8nMg",
+   "clip": "AmericanHotBulgogiBibleThump-Evj5fPtHCE1Z8nMg",
+   "vod": "2953135566",
+   "vod_offset": 23043,
+   "created_at": "2026-12-09T02:04:47Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fc1a592f-9656-4945-b35a-70929e837c84/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 19.76,
+    "clippers": 4.0,
+    "hook": 2,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.51,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 18.71,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "other",
+   "title": "Someone crashes Braeden's bike.",
+   "all_titles": "Someone crashes Braeden's bike. | a | Crash 2 | Crazy crash",
+   "views": 1480,
+   "clippers": 4,
+   "age_h": 23.4,
+   "views_per_h": 63,
+   "duration": 12.3,
+   "url": "https://www.twitch.tv/lacy/clip/SparklingDaintyKangarooTakeNRG-ZXe_o_K_6ndsjXYj",
+   "clip": "SparklingDaintyKangarooTakeNRG-ZXe_o_K_6ndsjXYj",
+   "vod": "2953135566",
+   "vod_offset": 23349,
+   "created_at": "2026-12-09T02:10:19Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d58348b8-7ed8-4d67-8ff2-b0ad4c134282/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 18.08,
+    "clippers": 8.0,
+    "hook": 0,
+    "live": 0,
+    "length": 0
+   },
+   "fresh": 0.51,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 18.44,
+   "streamer": "theburntpeanut",
+   "name": "TheBurntPeanut",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-24 Justin: Burnt Peanut performs (launch-day 'vs GTA 6 traffic' 1,316 IG / 226 TT) -> weight 0.8 -> 1.1 (growth only, never submitted) | 11-25 Justin: \"burnt peanut gets views\" -> 1.1 -> 1.2; Live Clipper may spend credits on him (README ClipSpeed live route). | 11-27 night (Analyst): 1.2 -> 1.3 - 'found out you can sell stolen cars in GTA 6' TikTok 386, For You 0.97, 10 s avg of 23 s (best organic non-Speed TikTok since launch). | 11-30 night (Analyst): 1.3 -> 1.4 - BP holds our 2 best TikToks of the week (sell stolen cars 447, drivers fight back 417, For You 0.77-0.95) + FB car rules 376.",
+   "hook_type": "other",
+   "title": "Dino Backflip!",
+   "all_titles": "Dino Backflip!",
+   "views": 13,
+   "clippers": 1,
+   "age_h": 0.5,
+   "views_per_h": 26,
+   "duration": 9.4,
+   "url": "https://www.twitch.tv/theburntpeanut/clip/HardWimpySalamanderPhilosoraptor-PwNvwSGQfQt2uRTk",
+   "clip": "HardWimpySalamanderPhilosoraptor-PwNvwSGQfQt2uRTk",
+   "vod": "2954284600",
+   "vod_offset": 2908,
+   "created_at": "2026-12-10T01:15:24Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/97f3adec-da6f-47fe-9d62-33cc824e523f/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "490948",
+   "points": {
+    "velocity": 14.31,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": -3
+   },
+   "fresh": 0.99,
+   "game": "The Isle"
+  },
+  {
+   "score": 17.15,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "?",
+   "all_titles": "?",
+   "views": 6,
+   "clippers": 1,
+   "age_h": 0.8,
+   "views_per_h": 8,
+   "duration": 29.9,
+   "url": "https://www.twitch.tv/kaicenat/clip/BrainyRelatedWrenStinkyCheese-fleAssO0AVxFFNjc",
+   "clip": "BrainyRelatedWrenStinkyCheese-fleAssO0AVxFFNjc",
+   "vod": "2954217358",
+   "vod_offset": 6104,
+   "created_at": "2026-12-10T00:47:53Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ffb8d1cb-326a-4965-a838-7cdf6acb4775/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 9.45,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.98,
+   "game": "Movie Night"
+  },
+  {
+   "score": 16.69,
+   "streamer": "theburntpeanut",
+   "name": "TheBurntPeanut",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-24 Justin: Burnt Peanut performs (launch-day 'vs GTA 6 traffic' 1,316 IG / 226 TT) -> weight 0.8 -> 1.1 (growth only, never submitted) | 11-25 Justin: \"burnt peanut gets views\" -> 1.1 -> 1.2; Live Clipper may spend credits on him (README ClipSpeed live route). | 11-27 night (Analyst): 1.2 -> 1.3 - 'found out you can sell stolen cars in GTA 6' TikTok 386, For You 0.97, 10 s avg of 23 s (best organic non-Speed TikTok since launch). | 11-30 night (Analyst): 1.3 -> 1.4 - BP holds our 2 best TikToks of the week (sell stolen cars 447, drivers fight back 417, For You 0.77-0.95) + FB car rules 376.",
+   "hook_type": "other",
+   "title": "Gingy What is your Fortnite Name?!",
+   "all_titles": "Gingy What is your Fortnite Name?! | is he slow\ud83e\udd23\ud83e\udd23",
+   "views": 929,
+   "clippers": 2,
+   "age_h": 23.2,
+   "views_per_h": 40,
+   "duration": 28.7,
+   "url": "https://www.twitch.tv/theburntpeanut/clip/TransparentKathishSlothBudStar-vRonNAI5hMoRLTbk",
+   "clip": "TransparentKathishSlothBudStar-vRonNAI5hMoRLTbk",
+   "vod": "2953353668",
+   "vod_offset": 7577,
+   "created_at": "2026-12-09T02:18:58Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2139d462-69f9-4e69-a750-f36713544f46/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "33214",
+   "points": {
+    "velocity": 16.12,
+    "clippers": 4.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.52,
+   "game": "Fortnite"
+  },
+  {
+   "score": 16.48,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "story",
+   "title": "mom prasing him",
+   "all_titles": "mom prasing him",
+   "views": 9,
+   "clippers": 1,
+   "age_h": 2.1,
+   "views_per_h": 4,
+   "duration": 59.9,
+   "url": "https://www.twitch.tv/kaicenat/clip/LitigiousMistyAsteriskDoubleRainbow-VsoWCGyIfc-PFats",
+   "clip": "LitigiousMistyAsteriskDoubleRainbow-VsoWCGyIfc-PFats",
+   "vod": "2954217358",
+   "vod_offset": 1218,
+   "created_at": "2026-12-09T23:30:27Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2f99440c-eb9b-43b4-af20-bb7b2e873928/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 7.3,
+    "clippers": 0.0,
+    "hook": 2,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.96,
+   "game": "Movie Night"
+  },
+  {
+   "score": 14.41,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "story",
+   "title": "stable Ronaldo's reaction to the new Fortnite",
+   "all_titles": "stable Ronaldo's reaction to the new Fortnite",
+   "views": 9,
+   "clippers": 1,
+   "age_h": 1.8,
+   "views_per_h": 5,
+   "duration": 60,
+   "url": "https://www.twitch.tv/lacy/clip/KawaiiSpoopyMagpieCeilingCat-W9QuupbPr6fZhrs0",
+   "clip": "KawaiiSpoopyMagpieCeilingCat-W9QuupbPr6fZhrs0",
+   "vod": "2951415949",
+   "vod_offset": 4636,
+   "created_at": "2026-12-09T23:43:30Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d57120d6-3283-4ea0-bc8e-9cc9e9a363b2/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "33214",
+   "points": {
+    "velocity": 7.7,
+    "clippers": 0.0,
+    "hook": 2,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.96,
+   "game": "Fortnite"
+  }
+ ],
+ "already_posted": []
+}

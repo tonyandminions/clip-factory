@@ -1,11 +1,11 @@
-# Fresh pick shortlist 2026-12-09_1734 ET (last 24 h, Twitch official API)
+# Fresh pick shortlist 2026-12-09_2033 ET (last 24 h, Twitch official API)
 
-Live and worth clipping now (GTA 6, or a wide streamer on anything): missmikkaa [Grand Theft Auto VI, 4154]
-Roster live now (any game): clix - Just Chatting (5804), missmikkaa - Grand Theft Auto VI (4154), realkatieb - Fortnite (3991)
-What the roster's clips are about (last 24 h): Fortnite 37% (117), Just Chatting 34% (109), Grand Theft Auto VI 18% (57), QSMP 8% (24), Minecraft 2% (5), no category 1% (2), ROBLOX 0% (1), IRL 0% (1)
+Live and worth clipping now (GTA 6, or a wide streamer on anything): kaicenat [Movie Night, 83626], theburntpeanut [The Isle, 34849]
+Roster live now (any game): kaicenat - Movie Night (83626), theburntpeanut - The Isle (34849), clix - Just Chatting (5683), asianjeff - Fortnite (176)
+What the roster's clips are about (last 24 h): Fortnite 35% (108), Just Chatting 31% (94), Grand Theft Auto VI 17% (53), Movie Night 8% (25), QSMP 4% (11), ROBLOX 4% (11), no category 1% (2), The Isle 1% (2), Minecraft 1% (2)
 
-1. **Lacy** (LACY) score 21.6: "Braeden crashes." - 1993 views in 20.5 h by 2 clipper(s), 30 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/AmericanHotBulgogiBibleThump-Evj5fPtHCE1Z8nMg
-2. **Lacy** (LACY) score 21.16: "Crashed LOL" - 1385 views in 21.6 h by 3 clipper(s), 21 s, story, Just Chatting - https://www.twitch.tv/lacy/clip/CrackyCalmMoonANELE-zQ241dKS2kl2dNBa
-3. **Lacy** (LACY) score 19.81: "Someone crashes Braeden's bike." - 1348 views in 20.4 h by 3 clipper(s), 12 s, other, Just Chatting - https://www.twitch.tv/lacy/clip/SparklingDaintyKangarooTakeNRG-ZXe_o_K_6ndsjXYj
-4. **TheBurntPeanut** (growth) score 16.48: "Gingy What is your Fortnite Name?!" - 675 views in 20.3 h by 2 clipper(s), 29 s, other, Fortnite - https://www.twitch.tv/theburntpeanut/clip/TransparentKathishSlothBudStar-vRonNAI5hMoRLTbk
-5. **MissMikkaa** (growth) score 13.45: "When the foam party goes horribly wrong...." - 29 views in 3.9 h by 2 clipper(s), 40 s, story, Grand Theft Auto VI - https://www.twitch.tv/missmikkaa/clip/BraveBoldDelicataChefFrank-mQ_rB2H32-OjKcZL
+1. **KaiCenat** (growth) score 51.47: "Avengers will assemble on Kai's stream! 😲 🔥 ⭐ on Dec 12 12pm EST!" - 446 views in 2.2 h by 3 clipper(s), 29 s, mechanic, Movie Night - https://www.twitch.tv/kaicenat/clip/RoughMotionlessFishSmoocherZ-ih8Cv2_xLu5l2LHj
+2. **KaiCenat** (growth) score 41.09: "Wolverine uses his powers 👏" - 389 views in 1.8 h by 2 clipper(s), 55 s, other, Movie Night - https://www.twitch.tv/kaicenat/clip/BlindingPlainClipsdadChocolateRain-rTu9XnHh84Gy30he
+3. **KaiCenat** (growth) score 38.13: "Peak X-Men Dialogue 🔥" - 141 views in 0.5 h by 1 clipper(s), 58 s, other, Movie Night - https://www.twitch.tv/kaicenat/clip/RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm
+4. **KaiCenat** (growth) score 32.07: "kai makes history" - 27 views in 2.3 h by 2 clipper(s), 60 s, mechanic, Movie Night - https://www.twitch.tv/kaicenat/clip/HorribleThoughtfulSlothDeIlluminati-6e58u-7SNexpz8SJ
+5. **KaiCenat** (growth) score 26.41: "kai makes history" - 25 views in 2.3 h by 1 clipper(s), 30 s, mechanic, Movie Night - https://www.twitch.tv/kaicenat/clip/SquareDependableKittenFunRun-D7EMvypm6Bhye1hN
