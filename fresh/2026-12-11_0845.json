@@ -1,0 +1,931 @@
+{
+ "scanned_at": "2026-12-11T13:45:23.966745+00:00",
+ "hours": 24,
+ "live_on_gta6": [
+  "kaicenat"
+ ],
+ "live_detail": [
+  {
+   "login": "kaicenat",
+   "game": "Movie Night",
+   "viewers": 22013,
+   "wide": true
+  }
+ ],
+ "roster_live_now": [
+  {
+   "login": "kaicenat",
+   "game": "Movie Night",
+   "viewers": 22013,
+   "title": "\ud83c\udf7f WATCHING EVERY MARVEL MOVIE ON STREAM NEXT: Black Panther: Wakanda Forever (2022) \ud83c\udf7f"
+  }
+ ],
+ "roster_game_mix": [
+  {
+   "_id": "509658",
+   "game": "Just Chatting",
+   "clips": 116,
+   "clip_views": 6996,
+   "streamers": [
+    "clix",
+    "jasontheween",
+    "lacy",
+    "yourragegaming"
+   ],
+   "share": 0.31
+  },
+  {
+   "_id": "1832161062",
+   "game": "Movie Night",
+   "clips": 45,
+   "clip_views": 14482,
+   "streamers": [
+    "kaicenat"
+   ],
+   "share": 0.12
+  },
+  {
+   "_id": "27127",
+   "game": "Amnesia: The Dark Descent",
+   "clips": 45,
+   "clip_views": 881,
+   "streamers": [
+    "missmikkaa"
+   ],
+   "share": 0.12
+  },
+  {
+   "_id": "1753787976",
+   "game": "ROB RUN",
+   "clips": 39,
+   "clip_views": 1384,
+   "streamers": [
+    "theburntpeanut"
+   ],
+   "share": 0.11
+  },
+  {
+   "_id": "1422023940",
+   "game": "QSMP",
+   "clips": 37,
+   "clip_views": 2831,
+   "streamers": [
+    "realkatieb"
+   ],
+   "share": 0.1
+  },
+  {
+   "_id": "1879354110",
+   "game": "The Game Awards",
+   "clips": 34,
+   "clip_views": 996,
+   "streamers": [
+    "kreekcraft",
+    "yourragegaming"
+   ],
+   "share": 0.09
+  },
+  {
+   "_id": "33214",
+   "game": "Fortnite",
+   "clips": 20,
+   "clip_views": 580,
+   "streamers": [
+    "clix",
+    "jasontheween",
+    "lacy",
+    "theburntpeanut"
+   ],
+   "share": 0.05
+  },
+  {
+   "_id": "1867279146",
+   "game": "Grand Theft Auto VI",
+   "clips": 18,
+   "clip_views": 166,
+   "streamers": [
+    "bobby_vanriper",
+    "kaicenat",
+    "missmikkaa",
+    "realkatieb",
+    "theburntpeanut",
+    "yourragegaming"
+   ],
+   "share": 0.05
+  },
+  {
+   "_id": "23020",
+   "game": "ROBLOX",
+   "clips": 11,
+   "clip_views": 232,
+   "streamers": [
+    "asianjeff",
+    "kreekcraft"
+   ],
+   "share": 0.03
+  },
+  {
+   "_id": "490948",
+   "game": "The Isle",
+   "clips": 3,
+   "clip_views": 24,
+   "streamers": [
+    "theburntpeanut"
+   ],
+   "share": 0.01
+  },
+  {
+   "_id": "671595268",
+   "game": "Playable Archive",
+   "clips": 2,
+   "clip_views": 21,
+   "streamers": [
+    "missmikkaa"
+   ],
+   "share": 0.01
+  },
+  {
+   "_id": "460630",
+   "game": "Rainbow Six Siege",
+   "clips": 1,
+   "clip_views": 3,
+   "streamers": [
+    "bobby_vanriper"
+   ],
+   "share": 0.0
+  }
+ ],
+ "top": [
+  {
+   "score": 35.33,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "THUMB 2",
+   "all_titles": "THUMB 2 | kai worthy \u26a1\ufe0f",
+   "views": 3840,
+   "clippers": 2,
+   "age_h": 15.3,
+   "views_per_h": 251,
+   "duration": 30,
+   "url": "https://www.twitch.tv/kaicenat/clip/CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
+   "clip": "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
+   "vod": "2954743322",
+   "vod_offset": 27082,
+   "created_at": "2026-12-10T22:28:37Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/096f0fd2-42c8-4ff0-b733-5fbd22ed5d66/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 24.02,
+    "clippers": 4.0,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.68,
+   "game": "Movie Night"
+  },
+  {
+   "score": 28.98,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "THUMB",
+   "all_titles": "THUMB",
+   "views": 8391,
+   "clippers": 1,
+   "age_h": 15.3,
+   "views_per_h": 548,
+   "duration": 30,
+   "url": "https://www.twitch.tv/kaicenat/clip/RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+   "clip": "RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+   "vod": "2954743322",
+   "vod_offset": 26956,
+   "created_at": "2026-12-10T22:26:32Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ad3bdaee-c523-4043-ac86-cb4181b146ca/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 27.4,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.68,
+   "game": "Movie Night"
+  },
+  {
+   "score": 24.99,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "other",
+   "title": "gg",
+   "all_titles": "gg",
+   "views": 785,
+   "clippers": 1,
+   "age_h": 7.6,
+   "views_per_h": 104,
+   "duration": 56.9,
+   "url": "https://www.twitch.tv/lacy/clip/AttractiveEncouragingPenguinDendiFace-YhHt6Y_-kdKjc-qG",
+   "clip": "AttractiveEncouragingPenguinDendiFace-YhHt6Y_-kdKjc-qG",
+   "vod": "2955384860",
+   "vod_offset": 4894,
+   "created_at": "2026-12-11T06:10:45Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a65bd4a1-66bb-417d-8fb7-d9d2f29d3f83/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 20.2,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.84,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 23.11,
+   "streamer": "theburntpeanut",
+   "name": "TheBurntPeanut",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-24 Justin: Burnt Peanut performs (launch-day 'vs GTA 6 traffic' 1,316 IG / 226 TT) -> weight 0.8 -> 1.1 (growth only, never submitted) | 11-25 Justin: \"burnt peanut gets views\" -> 1.1 -> 1.2; Live Clipper may spend credits on him (README ClipSpeed live route). | 11-27 night (Analyst): 1.2 -> 1.3 - 'found out you can sell stolen cars in GTA 6' TikTok 386, For You 0.97, 10 s avg of 23 s (best organic non-Speed TikTok since launch). | 11-30 night (Analyst): 1.3 -> 1.4 - BP holds our 2 best TikToks of the week (sell stolen cars 447, drivers fight back 417, For You 0.77-0.95) + FB car rules 376. | 12-10 (Analyst): 1.4 -> 1.5 - 'sell stolen cars' TikTok 966 (best organic TikTok ever, still +~55/day via search) and 'drivers fight back' 677.",
+   "hook_type": "other",
+   "title": "SO CLOSE!!!!",
+   "all_titles": "SO CLOSE!!!!",
+   "views": 521,
+   "clippers": 1,
+   "age_h": 8.7,
+   "views_per_h": 60,
+   "duration": 47.1,
+   "url": "https://www.twitch.tv/theburntpeanut/clip/SmellyGiftedShallotImGlitch-9NqM5pBKCywMg6F_",
+   "clip": "SmellyGiftedShallotImGlitch-9NqM5pBKCywMg6F_",
+   "vod": "2955172810",
+   "vod_offset": 17950,
+   "created_at": "2026-12-11T05:01:58Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ab5d5ade-e69c-4415-b859-bf2f39275f57/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "1753787976",
+   "points": {
+    "velocity": 17.83,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.82,
+   "game": "ROB RUN"
+  },
+  {
+   "score": 21.91,
+   "streamer": "jasontheween",
+   "name": "jasontheween",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-29 night (Analyst): 1.1 -> 1.2 - 'GTA 6 has its own Instagram' FB 398 -> 802 at ~55 h (best Reel of the last 72 h); wide streamer from 11-29. Campaign ends 11-30 (expired_weight applies after). | 12-01 night (Analyst): campaign ended 11-30, so expired_weight (0.6) would have kicked in -> moved to 'growth' at 1.2 instead: he is a GO WIDER streamer and 'GTA 6 has its own Instagram' (804 FB at 72 h) is our best Reel of the last week. Growth only now: never submit, no Content Rewards reminder.",
+   "hook_type": "other",
+   "title": "Creepy doll opens eyes",
+   "all_titles": "Creepy doll opens eyes | 22 BTW",
+   "views": 1551,
+   "clippers": 2,
+   "age_h": 13.7,
+   "views_per_h": 113,
+   "duration": 30,
+   "url": "https://www.twitch.tv/jasontheween/clip/SincereAdorableOysterLitFam-LixJQt3MqLuaCMjD",
+   "clip": "SincereAdorableOysterLitFam-LixJQt3MqLuaCMjD",
+   "vod": "2955051738",
+   "vod_offset": 8974,
+   "created_at": "2026-12-11T00:02:20Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7adf6b45-6ea2-4f2d-bcee-ddf9eb49890e/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 20.57,
+    "clippers": 4.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.71,
+   "game": "Just Chatting"
+  }
+ ],
+ "others": [
+  {
+   "score": 21.39,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "other",
+   "title": "a",
+   "all_titles": "a",
+   "views": 513,
+   "clippers": 1,
+   "age_h": 8.8,
+   "views_per_h": 58,
+   "duration": 35.3,
+   "url": "https://www.twitch.tv/lacy/clip/AuspiciousCredulousCheeseChocolateRain-rboyJ_8LTtEZ1krF",
+   "clip": "AuspiciousCredulousCheeseChocolateRain-rboyJ_8LTtEZ1krF",
+   "vod": "2955384860",
+   "vod_offset": 412,
+   "created_at": "2026-12-11T04:55:36Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/875e296b-689d-4a69-a3ff-21b39a5d5dcc/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 17.72,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.82,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 20.96,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "story",
+   "title": "cooked",
+   "all_titles": "cooked | ghjh | \ud83c\udf34 MADE IT TO THE BAHAMAS \ud83c\udf34 IN MY HOTEL \ud83c\udf34 CHILLING WITH CHAT \ud83c\udf34 LEARNING TO PLAY POKER TOMORROW \ud83c\udf34 COREMAS SOON \ud83c\udf34 !CLIPPING",
+   "views": 54,
+   "clippers": 3,
+   "age_h": 8.3,
+   "views_per_h": 7,
+   "duration": 46.8,
+   "url": "https://www.twitch.tv/lacy/clip/BitterSpotlessKiwiRaccAttack-hEHTbFv9kHsizBXv",
+   "clip": "BitterSpotlessKiwiRaccAttack-hEHTbFv9kHsizBXv",
+   "vod": "2955384860",
+   "vod_offset": 2414,
+   "created_at": "2026-12-11T05:29:51Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b664c255-6be3-4afb-89ea-9af1bc23813f/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 8.76,
+    "clippers": 6.34,
+    "hook": 2,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.83,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 18.82,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "other",
+   "title": "Avengers Aura",
+   "all_titles": "Avengers Aura | hh | Bruce Aura",
+   "views": 558,
+   "clippers": 3,
+   "age_h": 20.9,
+   "views_per_h": 27,
+   "duration": 29.9,
+   "url": "https://www.twitch.tv/kaicenat/clip/CrackyTangibleArmadilloStrawBeary-lSd0MOS6xczQk2vz",
+   "clip": "CrackyTangibleArmadilloStrawBeary-lSd0MOS6xczQk2vz",
+   "vod": "2954743322",
+   "vod_offset": 6984,
+   "created_at": "2026-12-10T16:53:45Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ba2dbda9-8465-42bc-9584-dfe848f42c09/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 14.43,
+    "clippers": 6.34,
+    "hook": 0,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.57,
+   "game": "Movie Night"
+  },
+  {
+   "score": 18.78,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "other",
+   "title": "Lacys tweet is outta hand \ud83d\ude02",
+   "all_titles": "Lacys tweet is outta hand \ud83d\ude02",
+   "views": 268,
+   "clippers": 1,
+   "age_h": 8.3,
+   "views_per_h": 32,
+   "duration": 30,
+   "url": "https://www.twitch.tv/lacy/clip/ObliqueGiftedSashimiAMPEnergy-vNFRHE9cwDwJ0H_x",
+   "clip": "ObliqueGiftedSashimiAMPEnergy-vNFRHE9cwDwJ0H_x",
+   "vod": "2955384860",
+   "vod_offset": 2320,
+   "created_at": "2026-12-11T05:26:46Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4b07bb23-f9fa-42e5-a7cb-c95641916d18/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 15.22,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.83,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 17.83,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "story",
+   "title": "Lacy cracks up while chatting from Bahamas hotel",
+   "all_titles": "Lacy cracks up while chatting from Bahamas hotel | acciden",
+   "views": 52,
+   "clippers": 2,
+   "age_h": 8.6,
+   "views_per_h": 6,
+   "duration": 60,
+   "url": "https://www.twitch.tv/lacy/clip/AntediluvianStylishCheddarBrainSlug-Jvi_R-kGhwPYySac",
+   "clip": "AntediluvianStylishCheddarBrainSlug-Jvi_R-kGhwPYySac",
+   "vod": "2955384860",
+   "vod_offset": 1469,
+   "created_at": "2026-12-11T05:12:20Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c829a74a-c8e1-4c9e-9d36-c5e0d9970981/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 8.5,
+    "clippers": 4.0,
+    "hook": 2,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.82,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 17.34,
+   "streamer": "theburntpeanut",
+   "name": "TheBurntPeanut",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-24 Justin: Burnt Peanut performs (launch-day 'vs GTA 6 traffic' 1,316 IG / 226 TT) -> weight 0.8 -> 1.1 (growth only, never submitted) | 11-25 Justin: \"burnt peanut gets views\" -> 1.1 -> 1.2; Live Clipper may spend credits on him (README ClipSpeed live route). | 11-27 night (Analyst): 1.2 -> 1.3 - 'found out you can sell stolen cars in GTA 6' TikTok 386, For You 0.97, 10 s avg of 23 s (best organic non-Speed TikTok since launch). | 11-30 night (Analyst): 1.3 -> 1.4 - BP holds our 2 best TikToks of the week (sell stolen cars 447, drivers fight back 417, For You 0.77-0.95) + FB car rules 376. | 12-10 (Analyst): 1.4 -> 1.5 - 'sell stolen cars' TikTok 966 (best organic TikTok ever, still +~55/day via search) and 'drivers fight back' 677.",
+   "hook_type": "mechanic",
+   "title": "standard rob run stuff",
+   "all_titles": "standard rob run stuff",
+   "views": 54,
+   "clippers": 1,
+   "age_h": 10.6,
+   "views_per_h": 5,
+   "duration": 38.6,
+   "url": "https://www.twitch.tv/theburntpeanut/clip/TardyCrazyGrasshopperOSfrog-khQvTdrluWA2C1-R",
+   "clip": "TardyCrazyGrasshopperOSfrog-khQvTdrluWA2C1-R",
+   "vod": "2955172810",
+   "vod_offset": 11096,
+   "created_at": "2026-12-11T03:08:13Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/69f07904-f44e-4fe2-bb14-c14fe51a2dba/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "1753787976",
+   "points": {
+    "velocity": 7.84,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.78,
+   "game": "ROB RUN"
+  },
+  {
+   "score": 15.99,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "other",
+   "title": "tilted towers \ud83d\ude02",
+   "all_titles": "tilted towers \ud83d\ude02",
+   "views": 146,
+   "clippers": 1,
+   "age_h": 8.2,
+   "views_per_h": 18,
+   "duration": 30,
+   "url": "https://www.twitch.tv/lacy/clip/SavageWanderingElkOpieOP-1hrOYQmydobf2UQe",
+   "clip": "SavageWanderingElkOpieOP-1hrOYQmydobf2UQe",
+   "vod": "2955384860",
+   "vod_offset": 2792,
+   "created_at": "2026-12-11T05:35:46Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b97a640b-63d3-44df-9a15-516128d19b1b/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 12.76,
+    "clippers": 0.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.83,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 15.92,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "other",
+   "title": "NOWAY",
+   "all_titles": "NOWAY | KEKW",
+   "views": 55,
+   "clippers": 2,
+   "age_h": 8.4,
+   "views_per_h": 7,
+   "duration": 29.5,
+   "url": "https://www.twitch.tv/lacy/clip/IronicCuteEagleOneHand-bDG3tsvICL1EpyDh",
+   "clip": "IronicCuteEagleOneHand-bDG3tsvICL1EpyDh",
+   "vod": "2955384860",
+   "vod_offset": 1975,
+   "created_at": "2026-12-11T05:22:39Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/16f31660-f4c1-4894-8b3b-1ae51c23c3e7/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 8.78,
+    "clippers": 4.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.83,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 15.4,
+   "streamer": "jasontheween",
+   "name": "jasontheween",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-29 night (Analyst): 1.1 -> 1.2 - 'GTA 6 has its own Instagram' FB 398 -> 802 at ~55 h (best Reel of the last 72 h); wide streamer from 11-29. Campaign ends 11-30 (expired_weight applies after). | 12-01 night (Analyst): campaign ended 11-30, so expired_weight (0.6) would have kicked in -> moved to 'growth' at 1.2 instead: he is a GO WIDER streamer and 'GTA 6 has its own Instagram' (804 FB at 72 h) is our best Reel of the last week. Growth only now: never submit, no Content Rewards reminder.",
+   "hook_type": "other",
+   "title": "glazing marlon",
+   "all_titles": "glazing marlon | , ,MM | ggg",
+   "views": 229,
+   "clippers": 3,
+   "age_h": 15.9,
+   "views_per_h": 14,
+   "duration": 30,
+   "url": "https://www.twitch.tv/jasontheween/clip/AmazonianCalmSaladDatSheffy-3DEGe3ZNZE8IKVoP",
+   "clip": "AmazonianCalmSaladDatSheffy-3DEGe3ZNZE8IKVoP",
+   "vod": "2955051738",
+   "vod_offset": 1002,
+   "created_at": "2026-12-10T21:49:27Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/945e054b-209c-48b8-94c8-3cc5238fe2fe/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 11.87,
+    "clippers": 6.34,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.67,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 15.06,
+   "streamer": "theburntpeanut",
+   "name": "TheBurntPeanut",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-24 Justin: Burnt Peanut performs (launch-day 'vs GTA 6 traffic' 1,316 IG / 226 TT) -> weight 0.8 -> 1.1 (growth only, never submitted) | 11-25 Justin: \"burnt peanut gets views\" -> 1.1 -> 1.2; Live Clipper may spend credits on him (README ClipSpeed live route). | 11-27 night (Analyst): 1.2 -> 1.3 - 'found out you can sell stolen cars in GTA 6' TikTok 386, For You 0.97, 10 s avg of 23 s (best organic non-Speed TikTok since launch). | 11-30 night (Analyst): 1.3 -> 1.4 - BP holds our 2 best TikToks of the week (sell stolen cars 447, drivers fight back 417, For You 0.77-0.95) + FB car rules 376. | 12-10 (Analyst): 1.4 -> 1.5 - 'sell stolen cars' TikTok 966 (best organic TikTok ever, still +~55/day via search) and 'drivers fight back' 677.",
+   "hook_type": "mechanic",
+   "title": "rip money",
+   "all_titles": "rip money",
+   "views": 32,
+   "clippers": 1,
+   "age_h": 10.8,
+   "views_per_h": 3,
+   "duration": 30,
+   "url": "https://www.twitch.tv/theburntpeanut/clip/ObliqueCuteYamRlyTho-hbftZB0JIK2CaS1C",
+   "clip": "ObliqueCuteYamRlyTho-hbftZB0JIK2CaS1C",
+   "vod": "2955172810",
+   "vod_offset": 10384,
+   "created_at": "2026-12-11T02:54:54Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c58603c1-6dbb-47bb-a4ae-29e62df0a6c4/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "1753787976",
+   "points": {
+    "velocity": 5.97,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.77,
+   "game": "ROB RUN"
+  },
+  {
+   "score": 14.63,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "Kai Puts On Magnetos Glove",
+   "all_titles": "Kai Puts On Magnetos Glove",
+   "views": 51,
+   "clippers": 1,
+   "age_h": 15.3,
+   "views_per_h": 3,
+   "duration": 57.1,
+   "url": "https://www.twitch.tv/kaicenat/clip/SpunkyDrabPonySmoocherZ-9dk_gBJ_WN6THjYh",
+   "clip": "SpunkyDrabPonySmoocherZ-9dk_gBJ_WN6THjYh",
+   "vod": "2954743322",
+   "vod_offset": 26866,
+   "created_at": "2026-12-10T22:25:17Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1cdb1a8f-69ba-4790-8e4a-e86b9b85261f/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 6.36,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.68,
+   "game": "Movie Night"
+  },
+  {
+   "score": 14.57,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "Kai Cenat x Eric Voss",
+   "all_titles": "Kai Cenat x Eric Voss",
+   "views": 44,
+   "clippers": 1,
+   "age_h": 14.7,
+   "views_per_h": 3,
+   "duration": 60,
+   "url": "https://www.twitch.tv/kaicenat/clip/HorribleMagnificentApePJSalt-y2FFSKmuy6qUNce_",
+   "clip": "HorribleMagnificentApePJSalt-y2FFSKmuy6qUNce_",
+   "vod": "2954217358",
+   "vod_offset": 7610,
+   "created_at": "2026-12-10T23:01:46Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b87620b9-de95-461f-af71-4147c5136afb/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 6.01,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 2,
+    "length": 1
+   },
+   "fresh": 0.69,
+   "game": "Movie Night"
+  },
+  {
+   "score": 14.22,
+   "streamer": "lacy",
+   "name": "Lacy",
+   "campaign": "LACY",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook",
+    "x"
+   ],
+   "rule_note": "11-26 night (Analyst): 1.3 -> 1.4 - LACY stray dog FB grew to 1,115 (LACY = 5 of our top 8 FB Reels).",
+   "hook_type": "story",
+   "title": "lol",
+   "all_titles": "lol | \ud83c\udf34 MADE IT TO THE BAHAMAS \ud83c\udf34 IN MY HOTEL \ud83c\udf34 CHILLING WITH CHAT \ud83c\udf34 LEARNING TO PLAY POKER TOMORROW \ud83c\udf34 COREMAS SOON \ud83c\udf34 !CLIPPING",
+   "views": 22,
+   "clippers": 2,
+   "age_h": 8.8,
+   "views_per_h": 3,
+   "duration": 60,
+   "url": "https://www.twitch.tv/lacy/clip/DirtySilkyTruffleSMOrc-XPliwOvRefqCHr-W",
+   "clip": "DirtySilkyTruffleSMOrc-XPliwOvRefqCHr-W",
+   "vod": "2955384860",
+   "vod_offset": 633,
+   "created_at": "2026-12-11T05:04:24Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4fdcf703-a2de-4e36-b254-7eed5c97f219/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "509658",
+   "points": {
+    "velocity": 5.44,
+    "clippers": 4.0,
+    "hook": 2,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.82,
+   "game": "Just Chatting"
+  },
+  {
+   "score": 14.06,
+   "streamer": "kaicenat",
+   "name": "KaiCenat",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "added 11-25 by Justin (\"let's not forget about Kai Cenat too if he posts\"). Biggest name on the list: a Kai GTA 6 clip elsewhere had 150.7K likes with the title 'Kai Cenat was SHOCKED that NPCs he fought earlier REMEMBERED him & tried to jump him in GTA 6'. Growth only, never submitted. Twitch login kaicenat. Check the transcript for slurs; cut them out, never post them.",
+   "hook_type": "mechanic",
+   "title": "Kai laughs at sacred child and mother",
+   "all_titles": "Kai laughs at sacred child and mother",
+   "views": 75,
+   "clippers": 1,
+   "age_h": 12.3,
+   "views_per_h": 6,
+   "duration": 10,
+   "url": "https://www.twitch.tv/kaicenat/clip/IncredulousBloodyWhaleTBCheesePull-mnGHPyWPVJ8fOyRo",
+   "clip": "IncredulousBloodyWhaleTBCheesePull-mnGHPyWPVJ8fOyRo",
+   "vod": "2954743322",
+   "vod_offset": 37687,
+   "created_at": "2026-12-11T01:26:22Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c10a26a2-8154-444f-b0b0-06af30d3ca51/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": true,
+   "game_id": "1832161062",
+   "points": {
+    "velocity": 8.51,
+    "clippers": 0.0,
+    "hook": 6,
+    "live": 2,
+    "length": -3
+   },
+   "fresh": 0.74,
+   "game": "Movie Night"
+  },
+  {
+   "score": 13.62,
+   "streamer": "theburntpeanut",
+   "name": "TheBurntPeanut",
+   "campaign": "growth",
+   "campaign_expired": false,
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "rule_note": "11-24 Justin: Burnt Peanut performs (launch-day 'vs GTA 6 traffic' 1,316 IG / 226 TT) -> weight 0.8 -> 1.1 (growth only, never submitted) | 11-25 Justin: \"burnt peanut gets views\" -> 1.1 -> 1.2; Live Clipper may spend credits on him (README ClipSpeed live route). | 11-27 night (Analyst): 1.2 -> 1.3 - 'found out you can sell stolen cars in GTA 6' TikTok 386, For You 0.97, 10 s avg of 23 s (best organic non-Speed TikTok since launch). | 11-30 night (Analyst): 1.3 -> 1.4 - BP holds our 2 best TikToks of the week (sell stolen cars 447, drivers fight back 417, For You 0.77-0.95) + FB car rules 376. | 12-10 (Analyst): 1.4 -> 1.5 - 'sell stolen cars' TikTok 966 (best organic TikTok ever, still +~55/day via search) and 'drivers fight back' 677.",
+   "hook_type": "other",
+   "title": "this is our house!!!!",
+   "all_titles": "this is our house!!!! | what a save",
+   "views": 30,
+   "clippers": 2,
+   "age_h": 9.3,
+   "views_per_h": 3,
+   "duration": 30,
+   "url": "https://www.twitch.tv/theburntpeanut/clip/RoundKindRuffUncleNox-IXbh4-kfYOnHGLuP",
+   "clip": "RoundKindRuffUncleNox-IXbh4-kfYOnHGLuP",
+   "vod": "2955172810",
+   "vod_offset": 15964,
+   "created_at": "2026-12-11T04:27:59Z",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0bafc8a7-ac01-4b2a-a8d6-9bfbdf930e72/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "live_now": false,
+   "game_id": "1753787976",
+   "points": {
+    "velocity": 6.26,
+    "clippers": 4.0,
+    "hook": 0,
+    "live": 0,
+    "length": 1
+   },
+   "fresh": 0.81,
+   "game": "ROB RUN"
+  }
+ ],
+ "already_posted": []
+}
