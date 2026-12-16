@@ -1369,6 +1369,25 @@
    "platforms": "TT FB",
    "x": "2026-11-27 18:10 (by hand)",
    "fb": "2026-12-03 15:10"
+  },
+  {
+   "name": "JTW_MrBeastCall_v2",
+   "streamer": "jasontheween",
+   "vod": null,
+   "start": null,
+   "end": null,
+   "clip": null,
+   "clipspeed": {
+    "subscriptionId": "673aa3e5-c974-4886-80a3-9d5f2b650b0e",
+    "clips": [
+     "ba1f9173-2b80-4f86-b8b3-a2895a7bbd2c",
+     "c4251712-4a99-4dfd-95e3-8513d88ec058"
+    ]
+   },
+   "status": "scheduled",
+   "date": "2026-12-16 18:10",
+   "caption": "JasonTheWeen got a call from MrBeast mid-stream on Beast Games premiere day 😳 He wanted him to watch episode 1 #JasonTheWeen #BeastGames #streamer 🎬 twitch.tv/jasontheween",
+   "platforms": "YT FB"
   }
  ],
  "_note_x": "X (@tonyandminions, native-scheduled) is its own platform: a moment already on TT/IG/YT/FB can go on X once. 'x' = when it went/goes on X. Never post a moment on X twice."

@@ -671,6 +671,31 @@
    },
    "priority": 2,
    "x_slot": "2026-11-29 18:10 (by hand)"
+  },
+  {
+   "name": "JTW_MrBeastCall_v2",
+   "streamer": "jasontheween",
+   "campaign": "growth",
+   "media": "https://raw.githubusercontent.com/tonyandminions/clip-factory/out/run-131/JTW_MrBeastCall_v2/JTW_MrBeastCall_v2_HQ.mp4",
+   "caption": "JasonTheWeen got a call from MrBeast mid-stream on Beast Games premiere day 😳 He wanted him to watch episode 1 #JasonTheWeen #BeastGames #streamer 🎬 twitch.tv/jasontheween",
+   "yt_title": "MrBeast Called JasonTheWeen Live on Stream 😳 #shorts #beastgames",
+   "cover_ms": 7000,
+   "platforms": [
+    "youtube",
+    "facebook"
+   ],
+   "hook_type": "story",
+   "status": "scheduled",
+   "added": "2026-12-16T22:55:00Z",
+   "slot": "2026-12-16 18:10",
+   "platforms_scheduled": "YT FB",
+   "metricool_uuid": "4427347128317198574",
+   "source": "ClipSpeed live 12-16 session 673aa3e5-c974-4886-80a3-9d5f2b650b0e, clips ba1f9173 + c4251712 (two halves of one call, joined)",
+   "note": "wide clip (Just Chatting moment), 22.7 s; not on TikTok (tiktok.route.restart_rule); swear muted by hand 12.42-12.84; chat overlay with a slur cropped out; caller = MrBeast per stream chat + Beast Games S3 premiere 12-16",
+   "point": {
+    "type": "wow",
+    "line": "MrBeast personally called JasonTheWeen mid-stream on Beast Games premiere day to get him to watch episode 1."
+   }
   }
  ]
 }
