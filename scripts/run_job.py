@@ -27,6 +27,9 @@ Job JSON (jobs/<anything>.json), a single object or a list of objects:
   "csband": false,                        # ClipSpeed live clip (official ClipSpeed connector, 11-24): finds the cam+game band
                                           #   between ClipSpeed's black title/caption bars, drops their burned captions/title,
                                           #   cam = band top, game = bottom 16:9 of the band; rebuilt with OUR title + captions
+  "join": null,                           # [{"url","seg":[s,e]},...] instead of "url": ClipSpeed clips that are halves of ONE
+                                          #   moment, joined in order (12-16)
+  "full": null,                           # "x,y,w,h": one picture, no cam/game split (Just Chatting / IRL, 12-16)
   "mute": null,                           # "auto" = silence every swear Whisper finds (words.json flags; damn/goddamn/hoe left in)
                                           #   and/or [[s,e],...] extra windows in seconds of the FINISHED clip
                                           #   (Justin 11-24: "no bleeps, just cut audio" - a short silent gap, no tone)
@@ -202,6 +205,20 @@ def run(job):
             print(f"WARNING low audio match {info['match']}", flush=True)
         if job.get("ss") is None: job["ss"] = info["ss"]
         if job.get("to") is None: job["to"] = info["to"]
+    elif job.get("join"):  # several clips of one continuous moment (12-16): [{"url","seg":[s,e]},...] joined in order
+        parts = []
+        for i, j in enumerate(job["join"]):
+            raw = os.path.join(od, f"join{i}_raw.mp4"); part = os.path.join(od, f"join{i}.mp4"); s, e = j["seg"]
+            sh("yt-dlp", "-q", "--no-warnings", "-S", "res,fps,ext:mp4:m4a", "--merge-output-format", "mp4", "-o", raw, j["url"])
+            sh("ffmpeg", "-v", "error", "-y", "-ss", str(s), "-to", str(e), "-i", raw, "-vf", "scale=1080:1920,setsar=1,fps=30",
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000",
+               "-ac", "2", "-b:a", "192k", part)
+            os.remove(raw); parts.append(part)
+        n = len(parts)
+        fc = "".join(f"[{i}:v][{i}:a]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"
+        sh("ffmpeg", "-v", "error", "-y", *sum((["-i", q] for q in parts), []), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-c:a", "aac", "-b:a", "192k", src)
+        for q in parts: os.remove(q)
     elif job.get("file"):
         sh("cp", job["file"], src)
     else:
@@ -254,7 +271,7 @@ def run(job):
         capsfile = os.path.join(od, "caps_manual.json"); json.dump(cap, open(capsfile, "w"))
     hq = os.path.join(od, f"{name}_HQ.mp4")
     cmd = [sys.executable, os.path.join(HERE, "build_split.py"), src, hq, "--title", *job["title"]]
-    for k in ("cam", "game", "alt", "ss", "to", "credit", "setup", "style", "setup_dur"):
+    for k in ("cam", "game", "full", "alt", "ss", "to", "credit", "setup", "style", "setup_dur"):
         if job.get(k) is not None:
             cmd += [f"--{k.replace('_', '-')}", str(job[k])]
     if job.get("camfit"):

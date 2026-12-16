@@ -24,6 +24,7 @@ ap.add_argument("--title", nargs="+", required=True)
 ap.add_argument("--caps")
 ap.add_argument("--cam", default="0,10,572,286")
 ap.add_argument("--game", default="576,200,1100,619")
+ap.add_argument("--full", help="x,y,w,h: one full-width picture instead of the cam/game split (Just Chatting, IRL); captions sit right under it")
 ap.add_argument("--alt", help="x,y,start,end: shift game crop origin during a time window")
 ap.add_argument("--ss", type=float); ap.add_argument("--to", type=float)
 ap.add_argument("--tsize", type=int, default=48)
@@ -54,6 +55,11 @@ if GAME_FIRST:
     GAME_Y, CAP_Y, CAM_Y2 = 334, 334 + GAME_H, 334 + GAME_H + 126
 else:
     CAM_Y2 = CAM_Y
+if a.full:
+    fx, fy, fw, fh = map(int, a.full.split(","))
+    FULL_H = min(int(1080 * fh / fw) // 2 * 2, 1148)
+    FULL_Y = 334
+    CAP_Y = FULL_Y + FULL_H
 print("style", st, "accent", LIME, "game_first", GAME_FIRST)
 
 cx, cy, cw, ch = map(int, a.cam.split(","))
@@ -136,6 +142,14 @@ fc = (
     f"[bg][cam]overlay={camx}:{CAM_Y2}[t1];[t1][game]overlay=0:{GAME_Y}[t2];"
     f"[t2]{','.join(dt + ([assf] if assf else []))},setsar=1[v]"
 )
+if a.full:
+    fc = (
+        f"[0:v]{PRE}setsar=1,fps={FPS},crop={fw}:{fh}:{fx}:{fy},split=2[b][c];"
+        f"[b]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness={BG_DARK}[bg];"
+        f"[c]scale=1080:{FULL_H}:flags=lanczos,unsharp=5:5:0.6:5:5:0.0,setsar=1[pic];"
+        f"[bg][pic]overlay=0:{FULL_Y}[t2];"
+        f"[t2]{','.join(dt + ([assf] if assf else []))},setsar=1[v]"
+    )
 cmd = ["ffmpeg", "-v", "error", "-y"]
 if a.ss is not None: cmd += ["-ss", str(a.ss)]
 if a.to is not None: cmd += ["-to", str(a.to)]
