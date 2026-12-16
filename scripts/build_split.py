@@ -55,10 +55,11 @@ if GAME_FIRST:
     GAME_Y, CAP_Y, CAM_Y2 = 334, 334 + GAME_H, 334 + GAME_H + 126
 else:
     CAM_Y2 = CAM_Y
+TITLE_BOT = 334
 if a.full:
     fx, fy, fw, fh = map(int, a.full.split(","))
     FULL_H = min(int(1080 * fh / fw) // 2 * 2, 1148)
-    FULL_Y = 334
+    FULL_Y = TITLE_BOT = 334 + 58 * max(0, len(a.title) - 2)   # a 3rd title line pushes the picture down
     CAP_Y = FULL_Y + FULL_H
 print("style", st, "accent", LIME, "game_first", GAME_FIRST)
 
@@ -75,7 +76,7 @@ if a.alt:
     gxe = f"'if(between(t,{s0},{s1}),{ax},{gx})'"
     gye = f"'if(between(t,{s0},{s1}),{ay},{gy})'"
 line_h = int(a.tsize * 1.22)
-y0 = TITLE_TOP + (334 - TITLE_TOP - len(a.title) * line_h) // 2
+y0 = TITLE_TOP + (TITLE_BOT - TITLE_TOP - len(a.title) * line_h) // 2
 for i, l in enumerate(a.title):
     col = "white"
     if l.startswith("*"):

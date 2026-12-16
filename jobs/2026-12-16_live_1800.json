@@ -1,0 +1,158 @@
+[
+ {
+  "name": "JTW_MrBeastCall_v2",
+  "join": [
+   {
+    "url": "https://cdn.clipspeed.ai/clips/b7ddb69b-eee8-4688-8c50-9bb721ec84b2/captioned_ba1f9173-2b80-4f86-b8b3-a2895a7bbd2c_1797460721587.mp4",
+    "seg": [
+     7.35,
+     19.0
+    ]
+   },
+   {
+    "url": "https://cdn.clipspeed.ai/clips/b7ddb69b-eee8-4688-8c50-9bb721ec84b2/captioned_c4251712-4a99-4dfd-95e3-8513d88ec058_1797460736972.mp4",
+    "seg": [
+     2.02,
+     13.0
+    ]
+   }
+  ],
+  "native": true,
+  "full": "60,784,700,476",
+  "title": [
+   "MrBeast CALLED JasonTheWeen live",
+   "the day Beast Games came back",
+   "*to get him to watch episode 1"
+  ],
+  "mute": [
+   [
+    12.42,
+    12.84
+   ]
+  ],
+  "style": 1,
+  "capstyle": "phrase",
+  "captions": [
+   [
+    0.15,
+    0.93,
+    "JIMMY!"
+   ],
+   [
+    1.0,
+    1.55,
+    "SORRY I MISSED YOUR"
+   ],
+   [
+    1.55,
+    2.15,
+    "*CALL, BRO"
+   ],
+   [
+    2.15,
+    3.05,
+    "I'M LIVE"
+   ],
+   [
+    3.09,
+    4.03,
+    "NO WORRIES"
+   ],
+   [
+    5.11,
+    6.7,
+    "OH, WHAT'S GOOD, BRO?"
+   ],
+   [
+    6.95,
+    7.65,
+    "WHAT UP?"
+   ],
+   [
+    7.9,
+    8.91,
+    "WHAT ARE YOU"
+   ],
+   [
+    8.91,
+    9.6,
+    "*DOING RIGHT NOW?"
+   ],
+   [
+    9.61,
+    10.21,
+    "I'M JUST IN THE"
+   ],
+   [
+    10.21,
+    11.6,
+    "*VALORANT TOURNAMENT"
+   ],
+   [
+    11.77,
+    13.23,
+    "OH, OKAY"
+   ],
+   [
+    13.23,
+    13.67,
+    "WELL, I WAS JUST"
+   ],
+   [
+    13.67,
+    14.37,
+    "GONNA SAY, IF YOU"
+   ],
+   [
+    14.37,
+    15.21,
+    "EVER GET BORED AND"
+   ],
+   [
+    15.21,
+    16.2,
+    "*NEED EASY CONTENT"
+   ],
+   [
+    16.29,
+    16.95,
+    "JUST DROPPED OUR"
+   ],
+   [
+    16.95,
+    17.47,
+    "*NEW SHOW"
+   ],
+   [
+    17.47,
+    18.21,
+    "I'D LOVE TO SEE"
+   ],
+   [
+    18.21,
+    18.85,
+    "WHAT YOU THINK OF"
+   ],
+   [
+    18.85,
+    19.65,
+    "*EPISODE ONE"
+   ],
+   [
+    19.65,
+    20.83,
+    "BET, BRO"
+   ],
+   [
+    20.83,
+    21.65,
+    "I COULD JUST WATCH"
+   ],
+   [
+    21.65,
+    22.4,
+    "*IT ON AMAZON PRIME"
+   ]
+  ]
+ }
+]
