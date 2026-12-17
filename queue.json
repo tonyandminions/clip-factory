@@ -688,6 +688,7 @@
    "status": "scheduled",
    "added": "2026-12-16T22:55:00Z",
    "slot": "2026-12-16 18:10",
+   "x_slot": "2026-12-17 10:10 (by hand)",
    "platforms_scheduled": "YT FB",
    "metricool_uuid": "4427347128317198574",
    "source": "ClipSpeed live 12-16 session 673aa3e5-c974-4886-80a3-9d5f2b650b0e, clips ba1f9173 + c4251712 (two halves of one call, joined)",
